@@ -147,6 +147,6 @@ sw.js                      Offline cache
 
 ## Attribution
 
-App created by Isabella Navarro, MD. Latest version November 2026. isaymotion@gmail.com
+App created by Isabella Navarro, MD. Latest version December 2026. isaymotion@gmail.com
 
 An independent study aid built from the DSM-5-TR. Not affiliated with or endorsed by the American Psychiatric Association. Criteria are summarized in the app's own words with page references. Always confirm exact wording, specifiers and codes against the manual.
