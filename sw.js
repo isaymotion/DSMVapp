@@ -2,9 +2,9 @@
    Cache names MUST start with this app's PREFIX ("dsm-companion-"): all isaymotion apps share one origin and one
    cache storage, so activate deletes only this app's own old caches and the other study apps keep their offline copies. */
 const PREFIX = 'dsm-companion-';
-const VERSION = PREFIX + '60.3.0';
+const VERSION = PREFIX + '60.4.0';
 const CORE = [
-  './', './index.html', './css/app.css', './js/app.js', './js/study.js', './js/practice.js', './js/assess.js', './js/case.js', './js/pdf.js', './js/pdf-fonts.js',
+  './', './index.html', './css/app.css', './js/app.js', './js/skins.js', './js/study.js', './js/practice.js', './js/assess.js', './js/case.js', './js/pdf.js', './js/pdf-fonts.js',
   './data/app-meta.js', './data/changelog.js', './data/hospital.js', './data/strings.js', './data/chapters.js',
   './manifest.webmanifest', './icons/favicon-64.png', './icons/home-icon.png', './icons/icon-192.png', './icons/icon-512.png'
 ];
