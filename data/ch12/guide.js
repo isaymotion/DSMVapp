@@ -946,7 +946,7 @@ SP.add("ch12", "guide", {
               ["D", "Not due to another mental disorder or medical condition (**arthritis, leg edema, peripheral ischemia, leg cramps**) or a behavioral condition (**positional discomfort**, habitual foot tapping)."],
               ["E", "Not due to a drug of abuse or **medication** (e.g., **akathisia**)."]
             ] },
-            { type: "callout", kind: "mnemonic", title: "URGE", text: "**U**rge to move the legs · **R**est brings it on · **G**etting up and moving relieves it · **E**vening and night are worse. Then **3 times a week for 3 months**, impairment, and no mimic. (Mnemonic written for this app, adapted from the familiar sleep-medicine version; DSM check: pp. 464–465.)" },
+            { type: "callout", kind: "mnemonic", title: "URGE", text: "**U**rge to move the legs · **R**est brings it on · **G**etting up and moving relieves it · **E**vening and night are worse. Then **3 times a week for 3 months**, impairment, and no mimic. (Published sleep-medicine mnemonic, Niazi 2015; DSM check: pp. 464–465.)" },
             { type: "list", title: "Features (p. 465)", items: [
               "A **sensorimotor, neurological** sleep disorder; sensations called **creeping, crawling, tingling, burning or itching**; the arms can be involved.",
               "Evening worsening is **independent of activity**.",

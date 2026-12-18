@@ -48,5 +48,29 @@ SP.add("ch08", "mnemonics", [
       ["T", "Trance", "Profound unresponsiveness outside accepted cultural or religious practice"]
     ],
     caveat: "Use **unspecified dissociative disorder (F44.9)** when the reason is not given or information is insufficient."
+  },
+  {
+    id: "m8-05", short: "Identity states + amnesia; no duration criterion", name: "DID", dx: "did", sec: "s8-did-criteria",
+    "for": "Dissociative identity disorder: Criteria A–C",
+    letters: [
+      ["D", "Disruption of identity", "Two or more distinct personality states (or possession), with discontinuity of self and agency (A)"],
+      ["I", "Inability to recall", "Recurrent gaps for everyday events, personal information or trauma, beyond ordinary forgetting (B)"],
+      ["D", "Distress", "Or impairment (C)"]
+    ],
+    caveat: "The letters stop at C. DSM-5-TR also excludes accepted **cultural or religious practice** and, in children, **imaginary playmates** (D), and **substances or medical conditions** such as blackouts or complex partial seizures (E).",
+    source: "Kadiyala 2020, General Psychiatry 33:e100109 (CC BY-NC 4.0)"
+  },
+  {
+    id: "m8-06", short: "Persistent or recurrent; reality testing intact", name: "DREAM (criteria version)", dx: "dpdr", sec: "s8-dpdr-criteria",
+    "for": "Depersonalization/derealization disorder: Criteria A–E",
+    letters: [
+      ["D", "Detachment experiences", "Persistent or recurrent depersonalization, derealization or both (A)"],
+      ["R", "Reality testing intact", "(B)"],
+      ["E", "Exclude other mental disorders", "Schizophrenia, panic disorder, MDD, acute stress disorder, PTSD, another dissociative disorder (E)"],
+      ["A", "Attributable not to a substance", "Or a medical condition such as seizures (D)"],
+      ["M", "Marked distress", "Or impairment (C)"]
+    ],
+    caveat: "Detachment covers both depersonalization (from self) and **derealization** (from surroundings); either alone is enough. Criterion C accepts distress **or impairment**, not distress alone.",
+    source: "Kadiyala 2020 (modified from Keshavan 2010), General Psychiatry 33:e100109 (CC BY-NC 4.0)"
   }
 ]);

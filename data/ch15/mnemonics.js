@@ -95,5 +95,56 @@ SP.add("ch15", "mnemonics", [
       ["P", "Psychosis", "Acts in response to a delusion or hallucination are excluded for both"]
     ],
     caveat: "DSM check: pyromania also excludes **money, sociopolitical ideology, concealing a crime, improving living circumstances** and **impaired judgment** (major NCD, intellectual developmental disorder, intoxication). Kleptomania items are **not needed for use or value**; ordinary theft and **malingering** are key look-alikes."
+  },
+  {
+    id: "m15-09", short: "ODD: 4 of 8 for 6 months", name: "REAL BADS", dx: "oppositional-defiant", sec: "s15-odd-criteria",
+    "for": "Oppositional defiant disorder: the eight Criterion A symptoms",
+    letters: [
+      ["R", "Resentful", "Often angry and resentful (A3)"],
+      ["E", "Easily annoyed", "Often touchy or easily irritated by others (A2)"],
+      ["A", "Argues with adults", "Often argues with authority figures (A4)"],
+      ["L", "Loses temper", "Often loses temper (A1)"],
+      ["B", "Blames others", "Often blames others for own mistakes or misbehavior (A7)"],
+      ["A", "Annoys deliberately", "Often annoys people on purpose (A6)"],
+      ["D", "Defies rules or requests", "Often actively defies or refuses adults’ requests or rules (A5)"],
+      ["S", "Spiteful", "Spiteful or vindictive (A8)"]
+    ],
+    caveat: "**≥4 of 8 for ≥6 months**, shown with **at least one person who is not a sibling**; spitefulness must occur **at least twice in 6 months**, other items most days (under 5) or weekly (5 and older). Not if **DMDD** criteria are met; severity counts **settings** (one = mild, two = moderate, three or more = severe).",
+    source: "Stubbe 2007, via Kadiyala 2020, General Psychiatry 33:e100109 (CC BY-NC 4.0)"
+  },
+  {
+    id: "m15-10", short: "Conduct disorder: 3 of 15", name: "BAD FOR A BUSINESS", dx: "conduct-disorder", sec: "s15-cd-criteria",
+    "for": "Conduct disorder: the 15 Criterion A behaviors",
+    letters: [
+      ["B", "Bullying", "Bullies, threatens or intimidates others (A1)"],
+      ["A", "Animal cruelty", "Physically cruel to animals (A5)"],
+      ["D", "Destroying property", "Deliberately destroys others’ property, other than by fire (A9)"],
+      ["F", "Fighting", "Often starts physical fights (A2)"],
+      ["O", "Out late at night", "Stays out at night despite parents’ rules (A13)"],
+      ["R", "Running away", "Runs away from home overnight (A14)"],
+      ["A", "Actively forcing sex", "Has forced someone into sexual activity (A7)"],
+      ["B", "Being cruel to people", "Physically cruel to people (A4)"],
+      ["U", "Using a weapon", "Has used a weapon that can cause serious harm (A3)"],
+      ["S", "Setting fires", "Deliberate fire setting meant to cause serious damage (A8)"],
+      ["I", "Into someone’s house, building or car", "Has broken in (A10)"],
+      ["N", "Not going to school", "Often truant (A15)"],
+      ["E", "Everyday lying or conning", "Lies to get goods or favors or to avoid obligations (A11)"],
+      ["S", "Stealing while confronting a victim", "Theft face to face with the victim (A6)"],
+      ["S", "Stealing without confronting a victim", "Steals items of more than trivial value, no confrontation (A12)"]
+    ],
+    caveat: "**≥3 in the past 12 months, ≥1 in the past 6 months**, with impairment; if **18 or older**, ASPD criteria must not be met. Staying out and truancy count only if they began **before 13**; running away needs **twice overnight** (or once for a long time). Specify onset (**before 10 = childhood-onset**) and **limited prosocial emotions**.",
+    source: "Stubbe 2007, via Kadiyala 2020, General Psychiatry 33:e100109 (CC BY-NC 4.0)"
+  },
+  {
+    id: "m15-11", short: "Conduct disorder: the four groups", name: "TRAP", dx: "conduct-disorder", sec: "s15-cd-criteria",
+    "for": "Conduct disorder: the four categories of Criterion A",
+    letters: [
+      ["T", "Theft and deceit (A10–12)", "Breaking and entering, conning, stealing without confronting a victim"],
+      ["R", "Rule breaking (A13–15)", "Out at night against rules, running away, truancy"],
+      ["A", "Aggression to people and animals (A1–7)", "Bullying, fights, weapons, cruelty, forced sex"],
+      ["P", "Property destruction (A8–9)", "Fire setting, other deliberate destruction"]
+    ],
+    caveat: "**stealing while confronting a victim** (A6) belongs to the **aggression** group, not theft. The groups only organize the 15 items: the threshold is still **≥3 in 12 months with ≥1 in the last 6 months**, from any group.",
+    source: "Fittestsurvival 2010, via Kadiyala 2020, General Psychiatry 33:e100109 (CC BY-NC 4.0)"
   }
 ]);

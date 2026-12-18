@@ -68,5 +68,30 @@ SP.add("ch09", "mnemonics", [
       ["E", "Extreme", "Severe, life-threatening risk (ignoring heart attack symptoms)"]
     ],
     caveat: "Not the Mini-Mental State Examination: just a hook. F54 requires a **medical condition** adversely affected by psychological or behavioral factors."
+  },
+  {
+    id: "m9-07", short: "One is enough", name: "TEA", dx: "ssd", sec: "s9-ssd-criteria",
+    "for": "Somatic symptom disorder: the three Criterion B options",
+    letters: [
+      ["T", "Thoughts", "Disproportionate and persistent, about how serious the symptoms are (B1)"],
+      ["E", "Emotion", "Persistently high anxiety about health or symptoms (B2)"],
+      ["A", "Actions", "Excessive time and energy devoted to symptoms or health (B3)"]
+    ],
+    caveat: "Criterion B needs **one or more**; distressing symptoms (A) and a symptomatic state typically **>6 months** (C) are also required. Specify **with predominant pain**, **persistent**, and severity (**mild**: one B; **moderate**: two or more).",
+    source: "Kadiyala 2020, General Psychiatry 33:e100109 (CC BY-NC 4.0)"
+  },
+  {
+    id: "m9-08", short: "≥6 months; care-seeking or care-avoidant", name: "Persistent search for any big disease", dx: "iad", sec: "s9-iad-criteria",
+    "for": "Illness anxiety disorder: Criteria A–F",
+    letters: [
+      ["Persistent", "Preoccupation", "With having or getting a serious illness (A)"],
+      ["Search", "Somatic symptoms absent or mild", "If a condition or high risk exists, the concern is clearly excessive (B)"],
+      ["For", "For at least 6 months", "The feared illness may change (E)"],
+      ["Any", "Anxiety about health", "High; easily alarmed about personal health (C)"],
+      ["Big", "Behaviors", "Excessive checking and reassurance seeking, or maladaptive avoidance of care (D)"],
+      ["Disease", "Disturbance not better explained", "By SSD, panic disorder, GAD, BDD, OCD or delusional disorder, somatic type (F)"]
+    ],
+    caveat: "Specify **care-seeking** or **care-avoidant** type. When distressing somatic symptoms are present, consider **somatic symptom disorder** instead.",
+    source: "Kadiyala 2020, General Psychiatry 33:e100109 (CC BY-NC 4.0)"
   }
 ]);

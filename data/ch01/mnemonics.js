@@ -112,5 +112,152 @@ SP.add("ch01", "mnemonics", [
       ["18", "Tics", "Onset before 18"]
     ],
     caveat: "DSM check: autism is usually recognized at **12–24 months** and stuttering begins by **6** in 80%–90%."
+  },
+  {
+    id: "m1-11", short: "Developmental onset + intellectual + adaptive deficits; severity by adaptive domain", name: "During development Intellects adapt by conceptual, social and practical support", dx: "idd", sec: "s1-idd-criteria",
+    "for": "Intellectual developmental disorder: Criteria A–C and how severity is graded",
+    letters: [
+      ["During development", "Onset", "Deficits begin in the developmental period (C)"],
+      ["Intellects", "Intellectual functions", "Reasoning, problem solving, abstract thinking, learning (A)"],
+      ["adapt", "Adaptive functioning", "Falls short of community standards for independence and responsibility (B)"],
+      ["conceptual, social, practical", "Three domains", "Severity is rated on adaptive functioning in each domain"],
+      ["support", "Supports needed", "Severity reflects how much support the person requires"]
+    ],
+    caveat: "DSM-5-TR renames the disorder **intellectual developmental disorder (intellectual disability)**. Deficits must be confirmed by **both clinical assessment and individualized standardized testing**, and severity rests on **adaptive functioning, not IQ**.",
+    source: "Kadiyala 2020, General Psychiatry 33:e100109 (CC BY-NC 4.0)"
+  },
+  {
+    id: "m1-12", short: "Expression or comprehension: words, sentences, discourse; below age; early onset", name: "Express or Comprehend words, sentences, discourses expected for age during development", dx: "language-disorder", sec: "s1-language",
+    "for": "Language disorder: Criteria A–C",
+    letters: [
+      ["Express or Comprehend", "Production or understanding", "Deficits on either side of language, in any modality (A)"],
+      ["words", "Vocabulary", "Reduced word knowledge and use"],
+      ["sentences", "Sentence structure", "Limited grammar and morphology"],
+      ["discourses", "Discourse", "Trouble linking sentences to explain or tell a story"],
+      ["expected for age", "Below age", "Abilities substantially and measurably below age, with functional limits (B)"],
+      ["during development", "Onset", "Begins in the early developmental period (C)"]
+    ],
+    caveat: "Leaves out Criterion D: not due to **hearing or other sensory impairment, motor dysfunction or a medical or neurological condition**, and not better explained by **IDD or global developmental delay**. Language covers spoken, written and sign.",
+    source: "Kadiyala 2020, General Psychiatry 33:e100109 (CC BY-NC 4.0)"
+  },
+  {
+    id: "m1-13", short: "Sound production problem that limits communication, from early development", name: "Sound limits communication during development", dx: "speech-sound-disorder", sec: "s1-speech-sound",
+    "for": "Speech sound disorder: Criteria A–C",
+    letters: [
+      ["Sound", "Speech sound production", "Persistent difficulty that hurts intelligibility (A)"],
+      ["limits communication", "Functional limits", "Restricts effective communication, participation, achievement or work (B)"],
+      ["during development", "Onset", "Begins in the early developmental period (C)"]
+    ],
+    caveat: "Add Criterion D: not due to **cerebral palsy, cleft palate, hearing loss, traumatic brain injury** or another medical or neurological condition.",
+    source: "Kadiyala 2020, General Psychiatry 33:e100109 (CC BY-NC 4.0)"
+  },
+  {
+    id: "m1-14", short: "Repetitions, prolongations, circumlocutions, broken words, blocks, whole-word repeats, tension", name: "Repeat or prolong or substitute the pauses or block repetitive tensions during development", dx: "stuttering", sec: "s1-stuttering",
+    "for": "Childhood-onset fluency disorder (stuttering): the Criterion A features and onset",
+    letters: [
+      ["Repeat", "Sound and syllable repetitions", ""],
+      ["prolong", "Prolongations", "Of consonants and vowels"],
+      ["substitute", "Circumlocutions", "Swapping in other words to avoid a feared one"],
+      ["pauses", "Broken words", "Pauses within a word"],
+      ["block", "Blocking", "Audible or silent"],
+      ["repetitive", "Monosyllabic whole-word repetitions", ""],
+      ["tensions", "Physically tense words", "Words produced with excess tension"],
+      ["during development", "Onset", "Early developmental period (C)"]
+    ],
+    caveat: "Missing Criteria B and D: **anxiety about speaking or limits on communication or performance**, and not due to a speech-motor or sensory deficit, neurological insult or medical condition. Onset after the developmental period is coded **F98.5** (adult-onset fluency disorder).",
+    source: "Kadiyala 2020, General Psychiatry 33:e100109 (CC BY-NC 4.0)"
+  },
+  {
+    id: "m1-15", short: "All four pragmatic deficits, early onset; not ASD", name: "Understand social and contextual rules of conversation during development", dx: "spcd", sec: "s1-spcd",
+    "for": "Social (pragmatic) communication disorder: the four Criterion A deficits and onset",
+    letters: [
+      ["Understand", "Nonliteral meaning", "Misses what is implied, idioms, humor, metaphor"],
+      ["social", "Social purposes", "Trouble greeting and sharing information in a socially fitting way"],
+      ["contextual", "Adapting to context", "Cannot shift style for the setting or listener"],
+      ["rules of conversation", "Conversation and storytelling", "Turn-taking, rephrasing, using cues"],
+      ["during development", "Onset", "Early, though it may show only when social demands rise"]
+    ],
+    caveat: "All **four** deficits are required. Onset is **Criterion C** (the paper labels it B); the mnemonic also omits **functional limits** (B) and Criterion D: not better explained by **ASD** (any restricted, repetitive behavior now or in the past means ASD), IDD or low structural language ability.",
+    source: "Kadiyala 2020, General Psychiatry 33:e100109 (CC BY-NC 4.0)"
+  },
+  {
+    id: "m1-16", short: "All three social items + 2 of 4 restricted/repetitive; early onset", name: "Reciprocate, relate and communicate in social interactions; Restrict repetitive, rigid and unusual reactive behavior during developmental period", dx: "asd", sec: "s1-asd-criteria",
+    "for": "Autism spectrum disorder: Criteria A, B and C",
+    letters: [
+      ["Reciprocate", "Social-emotional reciprocity", "A1"],
+      ["relate", "Relationships", "Developing, keeping and understanding them (A3)"],
+      ["communicate", "Nonverbal communication", "Eye contact, gestures, facial expression (A2)"],
+      ["Restrict", "Restricted, fixated interests", "Abnormal in intensity or focus (B3)"],
+      ["repetitive", "Stereotyped or repetitive", "Movements, object use or speech (B1)"],
+      ["rigid", "Insistence on sameness", "Inflexible routines and rituals (B2)"],
+      ["unusual reactive", "Sensory hyper- or hyporeactivity", "Or unusual sensory interests (B4)"],
+      ["during developmental period", "Onset", "Present early, though it may emerge or be masked later (C)"]
+    ],
+    caveat: "DSM-5-TR says Criterion A needs **all three**; Criterion B needs **two of four**. Also required: **impairment in current functioning** (D) and not better explained by **IDD or global developmental delay** (E).",
+    source: "Kadiyala 2020, General Psychiatry 33:e100109 (CC BY-NC 4.0)"
+  },
+  {
+    id: "m1-17", short: "Restricted/repetitive, social, onset, impairment and the IDD rule", name: "AUTISTICS", dx: "asd", sec: "s1-asd-criteria",
+    "for": "Autism spectrum disorder: Criteria A–E in one word",
+    letters: [
+      ["A", "Again and again", "Repetitive movements, object use or speech (B1)"],
+      ["U", "Unusual sensory reactivity", "Hyper- or hyporeactivity (B4)"],
+      ["T", "Toddlers", "Onset in early development (C)"],
+      ["I", "Insistence and interests", "Sameness and rituals (B2); restricted, intense interests (B3)"],
+      ["S", "Socioemotional reciprocity", "Deficits (A1)"],
+      ["T", "To relate", "Difficulty with relationships (A3)"],
+      ["I", "Impairment", "In current social, occupational or other functioning (D)"],
+      ["C", "Communication, nonverbal", "Poor for social interaction (A2)"],
+      ["S", "Social communication below level", "Lower than expected for general development, so not just IDD (E)"]
+    ],
+    caveat: "Gives the content but not the counts: **all three** A deficits and **two of four** B features. Record severity separately for each domain and the specifiers, including **with catatonia**.",
+    source: "Kadiyala 2020 (modified from Akunjee 2009), General Psychiatry 33:e100109 (CC BY-NC 4.0)"
+  },
+  {
+    id: "m1-18", short: "Social, communication, activities, reactivity, early onset", name: "SCARE", dx: "asd", sec: "s1-asd-criteria",
+    "for": "Autism spectrum disorder: a short version of Criteria A–C",
+    letters: [
+      ["S", "Social relationships and reciprocity", "Deficits (A1, A3)"],
+      ["C", "Communication", "Poor nonverbal communication for social interaction (A2)"],
+      ["A", "Activities", "Restricted, rigid and repetitive (B1–B3)"],
+      ["R", "Reactivity", "Sensory hyper- or hyporeactivity (B4)"],
+      ["E", "Early onset", "Early developmental period (C)"]
+    ],
+    caveat: "Omits **impairment in current functioning** (D) and the **IDD/global developmental delay** exclusion (E). Counts still apply: **all three** A deficits, **two of four** B features.",
+    source: "Kadiyala 2020 (modified from Haroon 2006), General Psychiatry 33:e100109 (CC BY-NC 4.0)"
+  },
+  {
+    id: "m1-19", short: "Nine inattention symptoms: 6 (5 from age 17) for 6 months", name: "ATTENTION", dx: "adhd", sec: "s1-adhd-criteria",
+    "for": "ADHD: the nine inattention symptoms (Criterion A1)",
+    letters: [
+      ["A", "Attention difficulty", "Trouble sustaining attention in tasks or play"],
+      ["T", "Trouble listening", "Seems not to listen when spoken to directly"],
+      ["T", "Tasks needing sustained effort", "Avoids or dislikes them"],
+      ["E", "Easily distracted", "By outside stimuli (or unrelated thoughts in adults)"],
+      ["N", "Necessary things lost", "Keys, books, phone, tools"],
+      ["T", "To finish is difficult", "Does not follow through on instructions or duties"],
+      ["I", "Is forgetful", "In daily activities"],
+      ["O", "Organization poor", "Trouble organizing tasks and activities"],
+      ["N", "Not careful", "Overlooks details, careless mistakes"]
+    ],
+    caveat: "Need **six** (**five** from age 17) for **6 months**, with several symptoms **before age 12**, in **two or more settings**, and clear interference with functioning; not better explained by another disorder.",
+    source: "Kadiyala 2020, General Psychiatry 33:e100109 (CC BY-NC 4.0)"
+  },
+  {
+    id: "m1-20", short: "Nine hyperactive-impulsive symptoms: 6 (5 from age 17) for 6 months", name: "RUN FIDGET", dx: "adhd", sec: "s1-adhd-criteria",
+    "for": "ADHD: the nine hyperactivity-impulsivity symptoms (Criterion A2)",
+    letters: [
+      ["R", "Runs or climbs", "Where it is inappropriate; in adolescents and adults, feeling restless"],
+      ["U", "Uninhibited in conversation", "Blurts out answers before the question is finished"],
+      ["N", "Not able to play quietly", "Or do leisure activities quietly"],
+      ["F", "Fidgets", "Taps, squirms in the seat"],
+      ["I", "Interrupts or intrudes", "On others’ conversations or activities"],
+      ["D", "Difficulty waiting", "For a turn"],
+      ["G", "Get going", "Always on the go, as if driven by a motor"],
+      ["E", "Evacuates seat", "Leaves the seat when expected to stay"],
+      ["T", "Talks excessively", ""]
+    ],
+    caveat: "Same rules as inattention: **six** (**five** from age 17) for **6 months**, several **before 12**, in **two or more settings**, with interference. The presentation (combined, inattentive, hyperactive/impulsive) depends on which lists are met.",
+    source: "Kadiyala 2020 (modified from Stubbe 2007), General Psychiatry 33:e100109 (CC BY-NC 4.0)"
   }
 ]);

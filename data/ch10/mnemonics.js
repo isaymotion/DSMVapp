@@ -88,5 +88,29 @@ SP.add("ch10", "mnemonics", [
       ["F", "Food", "Would you say food dominates your life?"]
     ],
     caveat: "A **screening** tool, not DSM criteria: two or more “yes” answers call for a full assessment."
+  },
+  {
+    id: "m10-09", short: "Anorexia: low Weight, Fear, Body image", name: "Weight Fear Bothers Anorexics", dx: "anorexia", sec: "s10-an-criteria",
+    "for": "Anorexia nervosa: the three criteria (A–C)",
+    letters: [
+      ["Weight", "Significantly low weight (A)", "Below the minimum expected for age, sex, developmental course and physical health"],
+      ["Fear", "Fear of fatness (B)", "Intense fear of gaining weight, or ongoing behavior that blocks weight gain"],
+      ["Bothers", "Body image (C)", "Weight or shape experienced in a distorted way"],
+      ["Anorexics", "Anorexia nervosa", "The disorder the sentence names"]
+    ],
+    caveat: "Criterion A is low weight **caused by restricted energy intake**, and C also counts **undue influence of shape on self-worth** or **not recognizing how serious the low weight is**. Specify **restricting or binge-eating/purging type** (last 3 months) and severity by **BMI** (mild ≥17 to extreme <15); amenorrhea is not required.",
+    source: "Kadiyala 2020 (modified from Stubbe 2007), General Psychiatry 33:e100109 (CC BY-NC 4.0)"
+  },
+  {
+    id: "m10-10", short: "Bulimia: Binge, Out of control, Concern, Purging", name: "Bulimics Over-Consume Pastries", dx: "bulimia", sec: "s10-bn-criteria",
+    "for": "Bulimia nervosa: binges, compensation, frequency and self-evaluation (Criteria A–D)",
+    letters: [
+      ["Bulimics", "Binge eating (A)", "Repeated episodes of eating a clearly large amount in a discrete period"],
+      ["Over", "Out of control (A)", "A sense of being unable to stop or to control what or how much is eaten"],
+      ["Consume", "Concern with shape and weight (D)", "Body shape and weight weigh too heavily in how the person judges themself"],
+      ["Pastries", "Purging and other compensation (B)", "Self-induced vomiting; laxatives, diuretics or other drugs; fasting; excessive exercise"]
+    ],
+    caveat: "Binges **and** compensatory behaviors must **both** occur at least **once a week for 3 months** (C), and the episodes must **not occur only during anorexia nervosa** (E), which the mnemonic omits. Severity counts **compensatory behaviors per week** (mild 1–3, moderate 4–7, severe 8–13, extreme ≥14).",
+    source: "Stubbe 2007 and Carlat 2005, via Kadiyala 2020, General Psychiatry 33:e100109 (CC BY-NC 4.0)"
   }
 ]);

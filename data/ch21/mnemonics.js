@@ -101,5 +101,30 @@ SP.add("ch21", "mnemonics", [
       ["S", "can't Stay still", "Unable to sit or stand still for at least several minutes; at worst, unable to hold any position for more than a few seconds"]
     ],
     caveat: "DSM check: p. 813. The manual's description needs the **subjective** complaint (inner restlessness, mostly in the legs, urge to move, distress if asked to stay still) **plus at least one** observed movement, typically within **4 weeks** of starting or raising the drug. A dose **increase** tends to worsen akathisia but temporarily relieve TD (p. 814)."
+  },
+  {
+    id: "m21-09", short: "Parkinsonism: TRAP", name: "TRAP", dx: "medication-induced-parkinsonism", sec: "s21-mip",
+    "for": "The cardinal parkinsonian features, used for medication-induced parkinsonism",
+    letters: [
+      ["T", "Tremor at rest", "Pill-rolling, 3–6 Hz; the least common of the main signs and may be absent"],
+      ["R", "Rigidity", "Lead-pipe, or cogwheel at wrists and elbows"],
+      ["A", "Akinesia and bradykinesia", "Slow, reduced movement; with rigidity, the more frequent findings"],
+      ["P", "Postural instability", "Listed among the other signs, with shuffling gait, hypophonia and micrographia"]
+    ],
+    caveat: "The diagnosis also needs a **time link** to starting or raising a causative drug, or **cutting an anticholinergic** (with DRBAs typically **2–4 weeks**, usually by 3 months), and no better explanation such as **Parkinson’s disease** or **catatonia**. Code **G21.11** for antipsychotics and other DRBAs, **G21.19** for other drugs.",
+    source: "Frank 2006, via Kadiyala 2020, General Psychiatry 33:e100109 (CC BY-NC 4.0)"
+  },
+  {
+    id: "m21-10", short: "NMS: FEVER", name: "FEVER", dx: "nms", sec: "s21-nms",
+    "for": "Clinical and laboratory markers of neuroleptic malignant syndrome",
+    letters: [
+      ["F", "Fever", "Above 38.0 °C on at least two oral readings, with heavy sweating"],
+      ["E", "Encephalopathy", "Delirium or altered consciousness, from dazed to stupor or coma; often early"],
+      ["V", "Vital signs unstable", "Raised or swinging pulse and blood pressure, fast breathing, incontinence, pallor"],
+      ["E", "Enzyme elevation", "Creatine kinase at least 4 times the upper limit of normal is common"],
+      ["R", "Rigidity", "Generalized, lead-pipe, usually not relieved by antiparkinsonian drugs"]
+    ],
+    caveat: "NMS has **no criteria set**; FEVER omits the **dopamine antagonist exposure** (generally within **72 hours**) and the need to exclude **CNS infection, malignant catatonia and other hyperthermic syndromes**. **No single lab result is specific**; code **G21.0**.",
+    source: "Christensen 2005, via Kadiyala 2020, General Psychiatry 33:e100109 (CC BY-NC 4.0)"
   }
 ]);

@@ -97,5 +97,43 @@ SP.add("ch16", "mnemonics", [
       ["S", "Spends time thinking", "Preoccupied with gambling"]
     ],
     caveat: "**Four or more** in 12 months (not two), not better explained by mania. Mild 4–5, moderate 6–7, severe 8–9. **F63.0**."
+  },
+  {
+    id: "m16-08", short: "2 of 11 in 12 months, as a sentence", name: "Haphazard knowledge of or failure to control problems in activities urges excess tolerance with time", dx: "alcohol-use", sec: "s16-sud",
+    "for": "Substance use disorder: all 11 Criterion A items, one key word each",
+    letters: [
+      ["Haphazard", "Hazardous use (8)", "Use in physically dangerous situations"],
+      ["knowledge", "Use despite knowing of harm (9)", "Keeps using despite a physical or psychological problem it causes or worsens"],
+      ["failure", "Role failure (5)", "Major obligations at work, school or home not met"],
+      ["control", "Failed control (2)", "Persistent wish or unsuccessful efforts to cut down"],
+      ["problems", "Social problems (6)", "Keeps using despite interpersonal problems it causes or worsens"],
+      ["activities", "Activities given up (7)", "Important social, work or leisure activities dropped or reduced"],
+      ["urges", "Craving (4)", "Strong desire or urge to use"],
+      ["excess", "Larger amounts or longer (1)", "More, or for longer, than intended"],
+      ["tolerance", "Tolerance (10)", "Needs more for the same effect, or less effect from the same amount"],
+      ["with", "Withdrawal (11)", "The characteristic syndrome, or use to relieve or avoid it"],
+      ["time", "Much time (3)", "A great deal of time getting, using or recovering"]
+    ],
+    caveat: "**≥2 of 11 within 12 months**; severity **mild 2–3, moderate 4–5, severe 6+**. Tolerance and withdrawal from **appropriately taken prescribed medicines are not counted**, and phencyclidine, other hallucinogen and inhalant use disorders **lack the withdrawal item**. Only **craving** may remain in early or sustained remission.",
+    source: "Kadiyala 2020, General Psychiatry 33:e100109 (CC BY-NC 4.0)"
+  },
+  {
+    id: "m16-09", short: "2 of 11; R = can't cut down", name: "WITHDRAW THE substance", dx: "alcohol-use", sec: "s16-sud",
+    "for": "Substance use disorder: the 11 Criterion A items",
+    letters: [
+      ["W", "Work, school or home failures (5)", "Major role obligations not met"],
+      ["I", "Interpersonal or social consequences (6)", "Keeps using despite social problems it causes or worsens"],
+      ["T", "Time (3)", "Much time getting, using or recovering"],
+      ["H", "Hazardous use (8)", "Use in physically dangerous situations"],
+      ["D", "Desire for the drug (4)", "Craving"],
+      ["R", "Reinstatement (2)", "Here means persistent desire or unsuccessful efforts to cut down or control use"],
+      ["A", "Activities given up (7)", "Important activities dropped or reduced"],
+      ["W", "Withdrawal (11)", "The characteristic syndrome, or use to relieve or avoid it"],
+      ["T", "Tolerance (10)", "Diminished effect or need for more"],
+      ["H", "Harmful use despite knowledge (9)", "Keeps using despite a physical or psychological problem it causes or worsens"],
+      ["E", "Exceeds intended amount or time (1)", "More, or for longer, than intended"]
+    ],
+    caveat: "**“Reinstatement” does not mean relapse**: it stands for criterion 2, **failed efforts to cut down or control**. Threshold **≥2 of 11 in 12 months**; withdrawal does **not apply** to phencyclidine, other hallucinogens or inhalants, and prescribed-medicine tolerance or withdrawal is **not counted**.",
+    source: "Kadiyala 2020, General Psychiatry 33:e100109 (CC BY-NC 4.0)"
   }
 ]);

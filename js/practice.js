@@ -276,7 +276,8 @@
 
   /* =====================================================================
      Mnemonics: #/mnemonics (library page) and #/mnemonics/drill[/<ch>]
-     Data: SP.add(ch, 'mnemonics', [{ id, name, for, letters: [[letter, word, detail]], caveat, dx, sec, original }])
+     Data: SP.add(ch, 'mnemonics', [{ id, name, for, letters: [[letter, word, detail]], caveat, dx, sec, original, source }])
+     source: short citation for a published mnemonic, shown as "Source:" under the DSM check
      Each mnemonic is also a card in the chapter's Mnemonics deck (spaced repetition).
      ===================================================================== */
   function prepMnemonics() {
@@ -301,7 +302,7 @@
     var all = mnemonicList(), prefs = store.get('mnPrefs', { ch: 'all' });
     if (prefs.ch !== 'all' && !A.chapter(prefs.ch)) prefs.ch = 'all';
     var chs = A.allChapters().filter(function (ch) { return (ch.mnemonics || []).length; });
-    var html = '<div class="wrap page mn-page">' + A.libHead(null, null, 'Mnemonics', 'Memory hooks for the criteria residents are asked about most. Each card spells the mnemonic out and says where it differs from the DSM, because the popular mnemonics are not word-for-word criteria. Mnemonics marked “app original” were written for this app.',
+    var html = '<div class="wrap page mn-page">' + A.libHead(null, null, 'Mnemonics', 'Memory hooks for the criteria residents are asked about most. Each card spells the mnemonic out and says where it differs from the DSM, because the popular mnemonics are not word-for-word criteria. Mnemonics marked “app original” were written for this app; published ones name their source.',
         '<a class="btn btn--solid" href="#/mnemonics/drill" id="mn-go">Drill them</a><a class="btn" href="#/mnemonics/pdf">Create PDF</a>') +
       '<div class="fam-chips mn-chips"><button type="button" class="filter" data-mch="all">All chapters</button>' + chs.map(function (ch) { return '<button type="button" class="filter" data-mch="' + ch.id + '">Ch ' + ch.number + '</button>'; }).join('') + '</div>' +
       '<div class="lib-tools"><label class="gloss__search"><span class="sr-only">Filter mnemonics</span><input type="search" id="mnq" placeholder="Filter: mania, depression, negative symptoms…" autocomplete="off"></label></div>' +
@@ -310,7 +311,7 @@
         return '<li class="mn-card" id="mn-' + esc(m.id) + '" data-ch="' + x.ch.id + '" data-t="' + esc((m.name + ' ' + plain(m['for'] || '') + ' ' + m.letters.map(function (l) { return plain(l[1]); }).join(' ')).toLowerCase()) + '">' +
           '<div class="mn-card__head"><p class="mn-card__name">' + esc(m.name) + (m.original ? ' <span class="mn-orig">App original</span>' : '') + '</p><p class="mn-card__for">' + fmt(m['for'] || '') + '</p></div>' +
           '<dl class="mn-list">' + m.letters.map(function (l) { return '<dt>' + esc(l[0]) + '</dt><dd><b>' + fmt(l[1]) + '</b>' + (l[2] ? '<span>' + fmt(l[2]) + '</span>' : '') + '</dd>'; }).join('') + '</dl>' +
-          (m.caveat ? '<p class="mn-caveat"><b>DSM check:</b> ' + fmt(m.caveat) + '</p>' : '') +
+          (m.caveat ? '<p class="mn-caveat"><b>DSM check:</b> ' + fmt(m.caveat) + '</p>' : '') + (m.source ? '<p class="mn-src">Source: ' + fmt(m.source) + '</p>' : '') +
           '<p class="mn-card__links"><span class="mn-card__ch">Ch ' + x.ch.number + '</span>' + (m.sec ? '<a href="#/c/' + x.ch.id + '/guide/' + m.sec + '">Study guide</a>' : '') + (d ? '<a href="#/dx/' + d.id + '">' + esc(d.name) + '</a>' : '') + '<a href="#/c/' + x.ch.id + '/cards/mnemonics/' + m.id + '">Practice card</a><span class="mn-st mn-st--' + st + '">' + (st === 'new' ? 'Not drilled yet' : st === 'mastered' ? 'Mastered' : 'Learning') + '</span></p></li>';
       }).join('') + '</ul></div>';
     A.setView('mnemonics', html);
@@ -391,7 +392,7 @@
       byCh.forEach(function (g) {
         g.ms.forEach(function (m) {
           topics.push({ topic: head(m, g.ch), items: ['For: ' + strip(m['for'])].concat(m.letters.map(function (l) { return l[0] + ' = **' + strip(l[1]) + '**'; })) });
-          key.push({ topic: head(m, g.ch), items: [m.letters.map(function (l) { return l[0] + ' = ' + strip(l[1]); }).join(' · ')].concat(m.caveat ? ['DSM check: ' + strip(m.caveat)] : []) });
+          key.push({ topic: head(m, g.ch), items: [m.letters.map(function (l) { return l[0] + ' = ' + strip(l[1]); }).join(' · ')].concat(m.caveat ? ['DSM check: ' + strip(m.caveat)] : []).concat(m.source ? ['Source: ' + strip(m.source)] : []) });
         });
       });
       spec.chapters.push({ kicker: 'Mnemonics worksheet', title: 'Spell out each mnemonic', source: src, running: 'DSM-5-TR mnemonics worksheet', topics: topics });
@@ -402,7 +403,7 @@
     var st = [];
     byCh.forEach(function (g) {
       g.ms.forEach(function (m) {
-        st.push({ topic: head(m, g.ch), items: ['*' + strip(m['for']) + '*'].concat(m.letters.map(function (l) { return '**' + l[0] + ' = ' + strip(l[1]) + '**' + (l[2] ? ': ' + strip(l[2]) : ''); })).concat(m.caveat ? ['DSM check: ' + m.caveat] : []) });
+        st.push({ topic: head(m, g.ch), items: ['*' + strip(m['for']) + '*'].concat(m.letters.map(function (l) { return '**' + l[0] + ' = ' + strip(l[1]) + '**' + (l[2] ? ': ' + strip(l[2]) : ''); })).concat(m.caveat ? ['DSM check: ' + m.caveat] : []).concat(m.source ? ['Source: ' + m.source] : []) });
       });
     });
     spec.chapters.push({ kicker: 'Study sheet', title: 'DSM-5-TR mnemonics', source: src, running: 'DSM-5-TR mnemonics', topics: st });

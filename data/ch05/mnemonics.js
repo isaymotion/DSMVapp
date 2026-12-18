@@ -33,7 +33,8 @@ SP.add("ch05", "mnemonics", [
       ["C", "Chills", "Or heat sensations"],
       ["C", "Choking", "Feelings of choking"]
     ],
-    caveat: "A panic attack needs **4 of 13**, with an abrupt surge that **peaks within minutes**. Culture-specific symptoms (tinnitus, neck soreness, headache, uncontrollable screaming or crying) **do not count**. Fewer than four = limited-symptom attack."
+    caveat: "A panic attack needs **4 of 13**, with an abrupt surge that **peaks within minutes**. Culture-specific symptoms (tinnitus, neck soreness, headache, uncontrollable screaming or crying) **do not count**. Fewer than four = limited-symptom attack.",
+    source: "Beck 2011, via Kadiyala 2020, General Psychiatry 33:e100109 (CC BY-NC 4.0)"
   },
   {
     id: "m5-03", short: "2 of 5; feared because escape or help may be unavailable", name: "COAST", original: true, dx: "agoraphobia", sec: "s5-agora-criteria",
@@ -82,5 +83,119 @@ SP.add("ch05", "mnemonics", [
       ["6", "Months: everything else", "Specific phobia, social anxiety, agoraphobia (typically); GAD (at least, more days than not)"]
     ],
     caveat: "Only GAD says “**at least** 6 months.” For the phobias, social anxiety, agoraphobia and adult separation anxiety, 6 months is “**typically**”: a guide applied with some flexibility."
+  },
+  {
+    id: "m5-07", short: "3 of 8; ≥4 weeks under 18, typically ≥6 months in adults", name: "HUG PANDaS", dx: "separation-anxiety", sec: "s5-sad-criteria",
+    "for": "Separation anxiety disorder: the eight Criterion A symptoms",
+    letters: [
+      ["H", "Harm or loss", "Worry about losing attachment figures or harm coming to them (A2)"],
+      ["U", "Untoward event", "Worry that something (getting lost, kidnapped, ill) will separate them (A3)"],
+      ["G", "Going out refused", "Reluctance to leave home for school, work or elsewhere (A4)"],
+      ["P", "Physical symptoms", "Headaches, stomachaches, nausea when separation looms (A8)"],
+      ["A", "Alone, afraid to be", "At home or elsewhere without attachment figures (A5)"],
+      ["N", "Nightmares", "Repeated dreams on the theme of separation (A7)"],
+      ["D", "Distress at separation", "Excessive, when it happens or is anticipated (A1)"],
+      ["S", "Sleeping away refused", "Or going to sleep without an attachment figure nearby (A6)"]
+    ],
+    caveat: "The letters cover Criterion A only (**3 of 8**). The paper gives a flat 6 months for adults; DSM-5-TR says **typically ≥6 months** (**≥4 weeks** under 18), and also requires distress or impairment (C) and the exclusions in D (autism, psychosis, agoraphobia, GAD, illness anxiety disorder).",
+    source: "Kadiyala 2020, General Psychiatry 33:e100109 (CC BY-NC 4.0)"
+  },
+  {
+    id: "m5-08", short: "Typically ≥6 months; rule out other anxiety disorders", name: "PHOBIA", dx: "specific-phobia", sec: "s5-phobia-criteria",
+    "for": "Specific phobia: Criteria A–F",
+    letters: [
+      ["P", "Persistent", "Typically 6 months or more (E)"],
+      ["H", "Handicapping", "Clinically significant distress or impairment (F)"],
+      ["O", "Out of proportion", "To the actual danger and the sociocultural context (D)"],
+      ["B", "Beginning immediately, almost always", "Contact with the object or situation provokes fear right away nearly every time (B)"],
+      ["I", "Intense fear", "Marked fear or anxiety about a specific object or situation (A)"],
+      ["A", "Avoidance", "Actively avoided, or endured with intense fear (C)"]
+    ],
+    caveat: "DSM-5-TR says **typically** 6 months, a flexible guide rather than a strict cutoff. PHOBIA omits **Criterion G**: not better explained by agoraphobia, OCD, PTSD, separation anxiety or social anxiety disorder. Children may show the fear by crying, tantrums, freezing or clinging.",
+    source: "Kadiyala 2020, General Psychiatry 33:e100109 (CC BY-NC 4.0)"
+  },
+  {
+    id: "m5-09", short: "Typically ≥6 months; the clinician judges proportion", name: "FEARED", dx: "social-anxiety", sec: "s5-social-criteria",
+    "for": "Social anxiety disorder: Criteria A–J",
+    letters: [
+      ["F", "Fear of scrutiny and of negative evaluation", "Social situations where one may be watched; fear of acting or showing anxiety in a way others will judge (A–B)"],
+      ["E", "Exposure provokes fear", "Almost always (C)"],
+      ["A", "Avoidance", "Or endured with intense fear (D)"],
+      ["R", "Recognizes it is out of proportion", "Read as: out of proportion to the actual threat (E)"],
+      ["E", "Exclusions and excess", "Not a substance, medical condition or another disorder (panic, BDD, autism); with a medical condition, fear unrelated or excessive (H–J)"],
+      ["D", "Distress and duration", "Distress or impairment; typically ≥6 months (F–G)"]
+    ],
+    caveat: "**R** is a DSM-IV leftover: since DSM-5 the person **need not recognize** the fear as excessive; the **clinician** judges proportion in cultural context. Duration is **typically** 6 months, and in children the fear must occur with **peers**, not only with adults.",
+    source: "Kadiyala 2020, General Psychiatry 33:e100109 (CC BY-NC 4.0)"
+  },
+  {
+    id: "m5-10", short: "Same criteria as FEARED, in another order", name: "ANTI-FEAR", dx: "social-anxiety", sec: "s5-social-criteria",
+    "for": "Social anxiety disorder: Criteria A–J",
+    letters: [
+      ["A", "Almost always provoked", "Social situations nearly always bring on fear or anxiety (C)"],
+      ["N", "Negative evaluation feared", "Of one’s actions or visible anxiety symptoms (B)"],
+      ["T", "Timing", "Typically 6 months or more (F)"],
+      ["I", "Impairment", "Or clinically significant distress (G)"],
+      ["F", "Fear of social situations", "Possible scrutiny: interacting, being observed, performing (A)"],
+      ["E", "Excessive or excluded", "With a medical condition, fear unrelated or excessive; not a substance, medical or other mental disorder (H–J)"],
+      ["A", "Avoidance", "Or endured with intense fear (D)"],
+      ["R", "Recognizes out of proportion", "Read as: out of proportion, as judged by the clinician (E)"]
+    ],
+    caveat: "As with FEARED, **R** reflects DSM-IV: DSM-5-TR does not require the person to see the fear as excessive. Specify **performance only** when the fear is limited to speaking or performing in public.",
+    source: "Kadiyala 2020, General Psychiatry 33:e100109 (CC BY-NC 4.0)"
+  },
+  {
+    id: "m5-11", short: "Recurrent unexpected attacks + ≥1 month of B or C", name: "ABCD", dx: "panic-disorder", sec: "s5-panic-criteria",
+    "for": "Panic disorder: what must follow the attacks (Criteria B–D)",
+    letters: [
+      ["A", "At least one attack", "Followed by ≥1 month of B, C or both (B)"],
+      ["B", "Behavior change", "Maladaptive, to avoid attacks, such as avoiding exercise or unfamiliar situations (B2)"],
+      ["C", "Concern", "Persistent worry about further attacks or their consequences: losing control, a heart attack, “going crazy” (B1)"],
+      ["D", "Disturbance otherwise unexplained", "Not a substance or medical condition (C); not better explained by another mental disorder (D)"]
+    ],
+    caveat: "ABCD starts after Criterion A, which needs **recurrent unexpected** panic attacks (**4 of 13**, peaking within minutes; see STUDENTS FEAR). Attacks only with social situations, phobic objects, obsessions, trauma reminders or separation point to another disorder.",
+    source: "Kadiyala 2020, General Psychiatry 33:e100109 (CC BY-NC 4.0)"
+  },
+  {
+    id: "m5-12", short: "Fear of 2 of the 5 situations", name: "COOPE", dx: "agoraphobia", sec: "s5-agora-criteria",
+    "for": "Agoraphobia: the five Criterion A situations",
+    letters: [
+      ["C", "Crowded areas", "Standing in line or being in a crowd"],
+      ["O", "Open spaces", "Parking lots, marketplaces, bridges"],
+      ["O", "Outside the home alone", ""],
+      ["P", "Public transport", "Cars, buses, trains, ships, planes"],
+      ["E", "Enclosed spaces", "Shops, theaters, cinemas"]
+    ],
+    caveat: "Fear of **2 of 5**, because escape might be difficult or help unavailable if panic-like, incapacitating or embarrassing symptoms occur (B). The remaining criteria are in PHOBIA (agoraphobia).",
+    source: "Knowmedge (online, accessed 2019), via Kadiyala 2020, General Psychiatry 33:e100109 (CC BY-NC 4.0)"
+  },
+  {
+    id: "m5-13", short: "Typically ≥6 months; irrespective of panic disorder", name: "PHOBIA (agoraphobia)", dx: "agoraphobia", sec: "s5-agora-criteria",
+    "for": "Agoraphobia: Criteria B–G",
+    letters: [
+      ["P", "Persistent", "Typically 6 months or more (F)"],
+      ["H", "Handicapping", "Distress or impairment (G)"],
+      ["O", "Out of proportion", "To the real danger and the sociocultural context (E)"],
+      ["B", "Because escape or help may fail", "Feared because getting out or getting help could be hard if panic-like, incapacitating or embarrassing symptoms strike (B)"],
+      ["I", "Intense fear, almost always", "The situations nearly always provoke fear or anxiety (C)"],
+      ["A", "Avoidance", "Avoided, endured with intense fear, or needs a companion (D)"]
+    ],
+    caveat: "DSM-5-TR says **typically** 6 months. PHOBIA omits **H–I**: with a medical condition the fear is clearly excessive, and it is not better explained by another disorder. Agoraphobia is diagnosed **irrespective of panic disorder**.",
+    source: "Kadiyala 2020, General Psychiatry 33:e100109 (CC BY-NC 4.0)"
+  },
+  {
+    id: "m5-14", short: "+ 3 of 6 symptoms (1 in children), more days than not", name: "WATCHER", dx: "gad", sec: "s5-gad-criteria",
+    "for": "Generalized anxiety disorder: Criteria A, B and D–F",
+    letters: [
+      ["W", "Worry", "Excessive, about a number of events or activities (A)"],
+      ["A", "Anxiety", "More days than not (A)"],
+      ["T", "Time", "At least 6 months (A)"],
+      ["C", "Controlling it is difficult", "(B)"],
+      ["H", "Handicapping", "Distress or impairment (D)"],
+      ["E", "Exclude another mental disorder", "The worry is not better explained by another disorder’s focus (F)"],
+      ["R", "Rule out substances and medical causes", "(E)"]
+    ],
+    caveat: "WATCHER leaves out **Criterion C**: **3 of 6** associated symptoms (restlessness, fatigue, poor concentration, irritability, muscle tension, sleep disturbance), **only 1** in children; see C-FIRST.",
+    source: "Kadiyala 2020 (modified from Berber 2000), General Psychiatry 33:e100109 (CC BY-NC 4.0)"
   }
 ]);

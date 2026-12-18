@@ -514,7 +514,7 @@
         { id: "insomnia", how: "Sleep-onset difficulty without leg urge." },
         { id: "gad", how: "Anxiety-induced restlessness not focused on the legs or evening." }
       ],
-      pearls: ["URGE: Urge, Rest, Getting up relieves, Evening (app mnemonic).", "Periodic leg movements in sleep in up to 90%.", "Children must describe symptoms in their own words.", "Check iron (treatment outside the DSM).", "ICSD-3 has no frequency or duration requirement."],
+      pearls: ["URGE: Urge, Rest, Getting up relieves, Evening (published mnemonic; Niazi 2015).", "Periodic leg movements in sleep in up to 90%.", "Children must describe symptoms in their own words.", "Check iron (treatment outside the DSM).", "ICSD-3 has no frequency or duration requirement."],
       cmp: { symptoms: "Leg urge at rest, relieved by moving, worse in the evening", exclusions: "Medical and behavioral mimics; medications (akathisia)", prevalence: "1.6% (moderate to severe, ≥3 times a week)", course: "Onset second or third decade; slow if early or familial, rapid if late" },
       clues: [["Core picture", "A 45-year-old who must get up and walk every evening because of crawling leg sensations that settle only with movement"], ["Duration rule", "≥3 nights a week for ≥3 months"], ["Code", "G25.81"]],
       updates: upd("**G25.81** is unchanged in the October 2024, 2025 and 2026 ICD-10-CM updates.")

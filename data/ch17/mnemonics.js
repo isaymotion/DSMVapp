@@ -117,5 +117,46 @@ SP.add("ch17", "mnemonics", [
       ["S", "Subcortical: speed", "Small vessel vascular, Parkinson’s, Huntington’s, HIV: slowed thinking, poor retrieval helped by cues, apathy, depression, motor signs"]
     ],
     caveat: "DSM check: a classic teaching frame, not DSM text; many people have features of both."
+  },
+  {
+    id: "m17-12", short: "Delirium: four As, three Cs", name: "4A and 3C", dx: "delirium", sec: "s17-delirium-criteria",
+    "for": "Delirium: Criteria A–E",
+    letters: [
+      ["A", "Attention disturbed (A)", "Reduced ability to direct, focus, sustain and shift attention"],
+      ["A", "Awareness reduced (A)", "Less oriented to the environment"],
+      ["A", "Abrupt or acute onset (B)", "Develops over hours to a few days, a change from baseline"],
+      ["A", "Altering in severity (B)", "Fluctuates during the course of the day"],
+      ["C", "Cognitive disturbance (C)", "An extra deficit: memory, orientation, language, visuospatial ability or perception"],
+      ["C", "Consequence of a cause (E)", "Evidence of a medical condition, substance intoxication or withdrawal, medication, toxin, or several"],
+      ["C", "Can’t be explained by another NCD; not Coma (D)", "Not better accounted for by a pre-existing or evolving NCD, and not in severely reduced arousal"]
+    ],
+    caveat: "E also covers **medication, toxin exposure and multiple etiologies**, not only medical illness or substances. Specify **acute or persistent** and **hyperactive, hypoactive or mixed**; code by cause (**F05** when due to a medical condition).",
+    source: "Kadiyala 2020, General Psychiatry 33:e100109 (CC BY-NC 4.0)"
+  },
+  {
+    id: "m17-13", short: "The six cognitive domains", name: "SAMPLE", dx: "major-ncd", sec: "s17-domains",
+    "for": "Neurocognitive disorders: the six domains used in every NCD criterion",
+    letters: [
+      ["S", "Social cognition", "Recognizing emotions, theory of mind"],
+      ["A", "Attention (complex)", "Sustained, divided and selective attention; processing speed"],
+      ["M", "Memory and learning", "Immediate span, recent memory, cued recall and recognition"],
+      ["P", "Perceptual-motor", "Visual perception, visuoconstruction, praxis, gnosis"],
+      ["L", "Language", "Naming, word finding, fluency, grammar, comprehension"],
+      ["E", "Executive function", "Planning, decisions, working memory, inhibition, flexibility"]
+    ],
+    caveat: "The manual’s term is **complex attention**. **One** impaired domain is enough for major or mild NCD (some etiologies ask for more, e.g., major NCD due to Alzheimer’s needs **two**).",
+    source: "Kadiyala 2020, General Psychiatry 33:e100109 (CC BY-NC 4.0)"
+  },
+  {
+    id: "m17-14", short: "Major NCD: Criteria A–D", name: "DIRE", dx: "major-ncd", sec: "s17-ncd-criteria",
+    "for": "Major neurocognitive disorder: Criteria A–D",
+    letters: [
+      ["D", "Decline (A)", "Significant drop from a previous level in one or more domains"],
+      ["I", "Interferes with independence (B)", "Needs help at least with complex daily tasks such as bills or medicines"],
+      ["R", "Rule out delirium (C)", "Not only during a delirium"],
+      ["E", "Exclude another mental disorder (D)", "Not better explained by, e.g., major depression or schizophrenia"]
+    ],
+    caveat: "The decline needs **both** a **concern** (person, informant or clinician) **and substantial objective impairment**, ideally on standardized testing. A **modest** decline with independence preserved is **mild NCD**. Specify **etiology**, **behavioral disturbance** and severity (**mild, moderate, severe**).",
+    source: "Kadiyala 2020, General Psychiatry 33:e100109 (CC BY-NC 4.0)"
   }
 ]);

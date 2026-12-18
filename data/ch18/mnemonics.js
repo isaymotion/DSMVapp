@@ -24,7 +24,8 @@ SP.add("ch18", "mnemonics", [
       ["C", "Confiding is avoided", "Fear information will be used against them (A3)"],
       ["T", "Threats in benign remarks", "Reads hidden demeaning meanings (A4)"]
     ],
-    caveat: "Four or more. Not only during psychosis; add “(premorbid)” if it preceded schizophrenia. **F60.0**."
+    caveat: "Four or more. Not only during psychosis; add “(premorbid)” if it preceded schizophrenia. **F60.0**.",
+    source: "Pinkofsky 1997 and Caplan 2008, via Kadiyala 2020, General Psychiatry 33:e100109 (CC BY-NC 4.0)"
   },
   {
     id: "m18-03", short: "4 of 7", name: "DISTANT", dx: "schizoid-pd", sec: "s18-schizoid",
@@ -38,7 +39,8 @@ SP.add("ch18", "mnemonics", [
       ["N", "No desire for relationships", "Neither desires nor enjoys close relationships (A1)"],
       ["T", "Takes pleasure in few activities", "(A4)"]
     ],
-    caveat: "Four or more. No cognitive-perceptual distortions (schizotypal) or suspiciousness (paranoid); no wish for closeness (unlike avoidant). **F60.1**."
+    caveat: "Four or more. No cognitive-perceptual distortions (schizotypal) or suspiciousness (paranoid); no wish for closeness (unlike avoidant). **F60.1**.",
+    source: "Pinkofsky 1997 and Caplan 2008, via Kadiyala 2020, General Psychiatry 33:e100109 (CC BY-NC 4.0)"
   },
   {
     id: "m18-04", short: "5 of 9", name: "ME PECULIAR", dx: "schizotypal-pd", sec: "s18-schizotypal",
@@ -55,7 +57,8 @@ SP.add("ch18", "mnemonics", [
       ["A", "Anxiety in social situations", "Does not lessen with familiarity; paranoid fears (A9)"],
       ["R", "Rule out psychosis and autism", "Not only during a psychotic disorder or ASD (B)"]
     ],
-    caveat: "Five or more of the nine A items. Code **F21**, also listed with the schizophrenia spectrum disorders (Ch 2, p. 104)."
+    caveat: "Five or more of the nine A items. Code **F21**, also listed with the schizophrenia spectrum disorders (Ch 2, p. 104).",
+    source: "Pinkofsky 1997 and Caplan 2008, via Kadiyala 2020, General Psychiatry 33:e100109 (CC BY-NC 4.0)"
   },
   {
     id: "m18-05", short: "3 of 7 + ages", name: "CORRUPT", dx: "antisocial-pd", sec: "s18-antisocial",
@@ -69,7 +72,8 @@ SP.add("ch18", "mnemonics", [
       ["P", "Planning fails", "Impulsivity (A3)"],
       ["T", "Temper", "Irritability and aggressiveness, fights (A4)"]
     ],
-    caveat: "Three or more **since age 15**, plus age **≥18** (B), **conduct disorder before 15** (C), and not only during schizophrenia or bipolar disorder (D). **F60.2**."
+    caveat: "Three or more **since age 15**, plus age **≥18** (B), **conduct disorder before 15** (C), and not only during schizophrenia or bipolar disorder (D). **F60.2**.",
+    source: "Pinkofsky 1997 and Caplan 2008, via Kadiyala 2020, General Psychiatry 33:e100109 (CC BY-NC 4.0)"
   },
   {
     id: "m18-06", short: "5 of 9", name: "IMPULSIVE", dx: "borderline-pd", sec: "s18-borderline",
@@ -85,7 +89,8 @@ SP.add("ch18", "mnemonics", [
       ["V", "Very angry", "Intense, inappropriate anger (8)"],
       ["E", "Efforts to avoid abandonment", "Frantic, real or imagined (1)"]
     ],
-    caveat: "Five or more. Self-harm counts **only** under criterion 5. Do not diagnose from a cross-section during a mood episode. **F60.3**."
+    caveat: "Five or more. Self-harm counts **only** under criterion 5. Do not diagnose from a cross-section during a mood episode. **F60.3**.",
+    source: "Senger 1997, via Kadiyala 2020, General Psychiatry 33:e100109 (CC BY-NC 4.0)"
   },
   {
     id: "m18-07", short: "5 of 8", name: "PRAISE ME", dx: "histrionic-pd", sec: "s18-histrionic",
@@ -100,7 +105,8 @@ SP.add("ch18", "mnemonics", [
       ["M", "Makes a show", "Theatrical, exaggerated (6)"],
       ["E", "Eye-catching appearance", "Uses looks to draw attention (4)"]
     ],
-    caveat: "Five or more. Wants **any** attention, even as fragile; narcissistic wants **admiration**. **F60.4**."
+    caveat: "Five or more. Wants **any** attention, even as fragile; narcissistic wants **admiration**. **F60.4**.",
+    source: "Pinkofsky 1997 and Caplan 2008, via Kadiyala 2020, General Psychiatry 33:e100109 (CC BY-NC 4.0)"
   },
   {
     id: "m18-08", short: "5 of 9", name: "SPECIAL ME", dx: "narcissistic-pd", sec: "s18-narcissistic",
@@ -130,7 +136,8 @@ SP.add("ch18", "mnemonics", [
       ["E", "Employment with contact avoided", "(1)"],
       ["S", "Self seen as inferior", "Inept, unappealing (6)"]
     ],
-    caveat: "Four or more. **Wants** relationships (unlike schizoid). **F60.6**."
+    caveat: "Four or more. **Wants** relationships (unlike schizoid). **F60.6**.",
+    source: "Pinkofsky 1997 and Caplan 2008, via Kadiyala 2020, General Psychiatry 33:e100109 (CC BY-NC 4.0)"
   },
   {
     id: "m18-10", short: "5 of 8", name: "RELIANCE", dx: "dependent-pd", sec: "s18-dependent",
@@ -145,7 +152,8 @@ SP.add("ch18", "mnemonics", [
       ["C", "Can’t be without a relationship", "Urgently seeks a replacement (7)"],
       ["E", "Excessive fear of being left alone", "To care for oneself (8)"]
     ],
-    caveat: "Five or more. Reacts to abandonment with **appeasement**, unlike borderline’s rage. **F60.7**."
+    caveat: "Five or more. Reacts to abandonment with **appeasement**, unlike borderline’s rage. **F60.7**.",
+    source: "Pinkofsky 1997 and Caplan 2008, via Kadiyala 2020, General Psychiatry 33:e100109 (CC BY-NC 4.0)"
   },
   {
     id: "m18-11", short: "4 of 8", name: "PERFECTS", dx: "ocpd", sec: "s18-ocpd",
@@ -184,5 +192,20 @@ SP.add("ch18", "mnemonics", [
       ["I", "Impulse control", ""]
     ],
     caveat: "Two or more of the four areas are required (Criterion A)."
+  },
+  {
+    id: "m18-14", short: "General PD: 2 of 4 areas + pervasive + early onset + distress", name: "AIM COIN As Per Distance", dx: "general-pd", sec: "s18-general",
+    "for": "General personality disorder: Criteria A–D",
+    letters: [
+      ["A", "Affectivity (A)", "Range, intensity, lability and fit of emotional responses"],
+      ["IM", "Impulse control (A)", ""],
+      ["CO", "Cognition (A)", "How self, others and events are perceived and interpreted"],
+      ["IN", "Interpersonal functioning (A)", ""],
+      ["A", "Adolescence or early adulthood onset (D)", "Stable and long-standing, traced back at least that far"],
+      ["P", "Pervasive and inflexible (B)", "Across a broad range of personal and social situations"],
+      ["D", "Distress or impairment (C)", "Social, occupational or other important areas"]
+    ],
+    caveat: "The pattern must deviate from the person’s **culture** in **two or more** of the four areas. The mnemonic omits **E** (not better explained by another mental disorder) and **F** (not due to a substance or medical condition). Under 18, traits must last **at least 1 year**, and antisocial PD is **never** diagnosed before 18.",
+    source: "Kadiyala 2020, General Psychiatry 33:e100109 (CC BY-NC 4.0)"
   }
 ]);

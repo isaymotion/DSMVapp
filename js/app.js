@@ -1170,7 +1170,7 @@
           '<p class="face__hint">' + (nOpen ? nOpen + ' of ' + c0.letters.length + ' revealed. ' : '') + 'Say each word aloud, then tap its letter to check. Flip for the details.</p>';
         back = '<p class="mn-for">' + fmt(c0['for'] || '') + '</p><p class="mn-name">' + esc(c0.name) + '</p><dl class="mn-list">' + c0.letters.map(function (l) {
           return '<dt>' + esc(l[0]) + '</dt><dd><b>' + fmt(l[1]) + '</b>' + (l[2] ? '<span>' + fmt(l[2]) + '</span>' : '') + '</dd>';
-        }).join('') + '</dl>' + (c0.caveat ? '<p class="mn-caveat"><b>DSM check:</b> ' + fmt(c0.caveat) + '</p>' : '');
+        }).join('') + '</dl>' + (c0.caveat ? '<p class="mn-caveat"><b>DSM check:</b> ' + fmt(c0.caveat) + '</p>' : '') + (c0.source ? '<p class="mn-src">Source: ' + fmt(c0.source) + '</p>' : '');
       } else if (isCase) {
         var partTag = twoStep ? '<p class="face__part">Part ' + (st.part + 1) + ' of 2' + (st.part ? ': same patient' : '') + '</p>' : '';
         var stemH = !st.part && c0.stem ? '<div class="face__stem">' + fmt(c0.stem) + '</div>' : '';
@@ -3520,6 +3520,7 @@
     var html = '<div class="wrap page about-page"><header class="page__head"><h1>' + esc(t('nav.about')) + '</h1><p>' + esc(META.tagline || '') + '</p></header>' +
       '<div class="prose"><p><strong>' + esc(APP) + '</strong> · ' + esc(t('about.version')) + ' ' + esc(META.version || '') + '</p>' +
         '<p>Study guides, high-yield summaries, criteria flashcards, board-style vignettes, diagnostic helpers and a disorder library for psychiatry residents, built chapter by chapter from the Diagnostic and Statistical Manual of Mental Disorders, Fifth Edition, Text Revision (DSM-5-TR, 2022). An independent study aid, not affiliated with or endorsed by the American Psychiatric Association; criteria are summarized in the app’s own words, so always confirm exact wording, specifiers and codes against the manual. Progress is saved only in this browser; use the backup panel in the footer to keep a copy.</p>' +
+        '<p>Many published mnemonics are adapted, with DSM-5-TR checks added, from Kadiyala PK. Mnemonics for diagnostic criteria of DSM V mental disorders: a scoping review. <i>General Psychiatry</i> 2020;33:e100109 (open access, CC BY-NC 4.0).</p>' +
         '<p>' + esc(ATTRIBUTION) + '</p></div>' +
       '<h2>' + esc(t('about.settings')) + '</h2><div class="card">' +
         segGroup('lang', t('about.language'), [['en', t('about.langEn')], ['tl', t('about.langTl')]], lang) +

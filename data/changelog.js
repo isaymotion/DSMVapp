@@ -9,6 +9,17 @@
    and "Latest version <Month YYYY>" in the footer (index.html), data/app-meta.js and README.md. */
 window.APP_CHANGELOG = [
   {
+    version: '61.0.0',
+    date: '2026-12-18',
+    title: '68 new published mnemonics; Chapter 4 treatment sources',
+    items: [
+      { type: 'content', text: 'Added 68 published mnemonics adapted from Kadiyala (General Psychiatry, 2020; CC BY-NC 4.0), across Chapters 1–10, 12, 15–18 and 21: for example AUTISTICS, ATTENTION and RUN FIDGET (ADHD), G-MAN SWEEPS MineCraft (catatonia), CARLoT, MIGFAST and PRe MED GAP (depressive specifiers), HUG PANDaS, FEARED, WATCHER, PILED, TRAAUMA with R3D2, AFRAID and SCARE, SLEEP and SLEEP LOT, REAL BADS, BAD FOR A BUSINESS, WITHDRAW THE substance, 4A and 3C (delirium) and FEVER (NMS). Each one is rechecked against the DSM-5-TR with a DSM check that says where it falls short.', href: '#/mnemonics', link: 'Open Mnemonics' },
+      { type: 'feature', text: 'Published mnemonics now name their source under the DSM check, on the Mnemonics page, the practice cards and the PDFs. Sources were added to classics such as SIGECAPS, DIGFAST, HE’S 2 SAD, STUDENTS FEAR, TRAUMA and the personality disorder mnemonics.' },
+      { type: 'correction', text: 'URGE (restless legs syndrome) was marked as written for this app; it is a published mnemonic (Niazi 2015) and is now credited.', ch: 'ch12' },
+      { type: 'update', text: 'Chapter 4 treatment bridges checked against current guidelines and labels (CANMAT 2023, NICE NG222, VA/DoD 2022, FDA, ACOG, NIMH, AACAP, Cochrane) and now list their sources. Changes: an adequate antidepressant trial is at least 4–6 weeks with a 2–4 week check; lorazepam is the usual first step for catatonia; antidepressant combination in persistent depressive disorder is hedged (trials are mixed); stimulants “may” reduce DMDD irritability; the poststroke antidepressant evidence is very low certainty.', ch: 'ch04', href: '#/dx/mdd', link: 'Open MDD' }
+    ]
+  },
+  {
     version: '60.7.0',
     date: '2026-12-18',
     title: 'Section list beside the text',

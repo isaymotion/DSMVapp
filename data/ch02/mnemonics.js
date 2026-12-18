@@ -34,5 +34,95 @@ SP.add("ch02", "mnemonics", [
       ["6 mo", "Schizophrenia", "At least 6 months, including at least 1 month of active-phase symptoms"]
     ],
     caveat: "Two more numbers to pair with it: **delusional disorder** needs delusions for **≥1 month** with no upper limit, and **schizoaffective disorder** needs **≥2 weeks** of psychosis without a major mood episode."
+  },
+  {
+    id: "m2-04", short: "Delusions ≥1 month; never schizophrenia A; functioning largely spared", name: "DeluSIONAL", dx: "delusional-disorder", sec: "s2-delusional",
+    "for": "Delusional disorder: Criteria A–E",
+    letters: [
+      ["Delu", "Delusions", "One or more (A)"],
+      ["S", "Schizophrenia A not met", "Never met (B)"],
+      ["I", "Impairment", "Functioning not markedly impaired apart from the delusion (C)"],
+      ["O", "Odd behavior absent", "Behavior not obviously bizarre or odd (C)"],
+      ["N", "Not due to a substance", "Or another medical condition (E)"],
+      ["A", "Absent or brief mood episodes", "Brief relative to the delusional periods (D)"],
+      ["L", "Lasts 1 month", "Or more (A)"]
+    ],
+    caveat: "Functioning need only be **not markedly impaired**, not unimpaired. **Hallucinations** may occur if not prominent and tied to the delusion; Criterion E also excludes **BDD and OCD**, and bizarre delusions are allowed, recorded with the **with bizarre content** specifier.",
+    source: "Kadiyala 2020, General Psychiatry 33:e100109 (CC BY-NC 4.0)"
+  },
+  {
+    id: "m2-05", short: "1 of 4 (one from H, D, speech) for ≥1 day, <1 month", name: "HalDol disorganizes speech and behavior in cat for at least 1 day but less than 1 month", dx: "brief-psychotic-disorder", sec: "s2-brief",
+    "for": "Brief psychotic disorder: Criteria A and B",
+    letters: [
+      ["Hal", "Hallucinations", ""],
+      ["Dol", "Delusions", ""],
+      ["disorganizes speech", "Disorganized speech", ""],
+      ["behavior in cat", "Disorganized or catatonic behavior", ""],
+      ["1 day, < 1 month", "Duration", "At least 1 day and less than 1 month"]
+    ],
+    caveat: "**One** symptom is enough, and it must be one of the first three. The episode must end in a **full return to premorbid functioning**; culturally sanctioned responses do not count, and mood disorder with psychosis, other psychotic disorders, substances and medical causes are excluded. Specify **with or without marked stressor(s)** or **with peripartum onset**.",
+    source: "Kadiyala 2020, General Psychiatry 33:e100109 (CC BY-NC 4.0)"
+  },
+  {
+    id: "m2-06", short: "2 of 5 (one from H, D, speech) for ≥1 month, <6 months", name: "HalDol disorganizes speech and behaviour in cat negatively for at least 1 month but less than 6 months", dx: "schizophreniform-disorder", sec: "s2-schizophreniform",
+    "for": "Schizophreniform disorder: Criteria A and B",
+    letters: [
+      ["Hal", "Hallucinations", ""],
+      ["Dol", "Delusions", ""],
+      ["disorganizes speech", "Disorganized speech", ""],
+      ["behaviour in cat", "Disorganized or catatonic behavior", ""],
+      ["negatively", "Negative symptoms", "Diminished emotional expression or avolition"],
+      ["1 month, < 6 months", "Duration", "All phases of the episode, including prodrome and residual"]
+    ],
+    caveat: "Needs **two of five**, at least one from the first three. **No decline in functioning** is required. Call it **provisional** while the person is still ill, and specify **with or without good prognostic features**; schizoaffective disorder, mood disorders with psychosis, substances and medical causes are excluded.",
+    source: "Kadiyala 2020, General Psychiatry 33:e100109 (CC BY-NC 4.0)"
+  },
+  {
+    id: "m2-07", short: "2 of 5 + functional decline; ≥6 months with ≥1 month active", name: "HalDol disorganizes speech & behavior in cat negatively impairing function for 6 months", dx: "schizophrenia", sec: "s2-scz-criteria",
+    "for": "Schizophrenia: Criteria A, B and C",
+    letters: [
+      ["Hal", "Hallucinations", ""],
+      ["Dol", "Delusions", ""],
+      ["disorganizes speech", "Disorganized speech", ""],
+      ["behavior in cat", "Disorganized or catatonic behavior", ""],
+      ["negatively", "Negative symptoms", ""],
+      ["impairing function", "Functional decline", "Work, relationships or self-care well below the earlier level (B)"],
+      ["6 months", "Duration", "Continuous signs for at least 6 months (C)"]
+    ],
+    caveat: "Criterion A needs **two of five** for a significant part of **1 month** (less if treated), one from the first three; the 6 months must include **≥1 month of active-phase symptoms**. Also exclude schizoaffective and mood disorders, substances and medical causes, and with **autism or a childhood communication disorder** require prominent delusions or hallucinations for ≥1 month.",
+    source: "Kadiyala 2020, General Psychiatry 33:e100109 (CC BY-NC 4.0)"
+  },
+  {
+    id: "m2-08", short: "2 of 5 for a month; one must be D, H or speech", name: "Delusions Herald Schizophrenic’s Bad News", dx: "schizophrenia", sec: "s2-scz-criteria",
+    "for": "Schizophrenia and schizophreniform disorder: the five Criterion A symptoms",
+    letters: [
+      ["Delusions", "Delusions", ""],
+      ["Herald", "Hallucinations", ""],
+      ["Schizophrenic’s", "Speech, disorganized", ""],
+      ["Bad", "Behavior, grossly disorganized or catatonic", ""],
+      ["News", "Negative symptoms", "Diminished emotional expression or avolition"]
+    ],
+    caveat: "Lists the symptoms but not the rule: **two or more** for a significant part of **1 month**, at least one being **delusions, hallucinations or disorganized speech**. Duration then separates schizophreniform (**1 to <6 months**) from schizophrenia (**≥6 months**).",
+    source: "Stubbe 2007, via Kadiyala 2020, General Psychiatry 33:e100109 (CC BY-NC 4.0)"
+  },
+  {
+    id: "m2-09", short: "3 or more of the 12 catatonic signs", name: "G-MAN SWEEPS MineCraft", dx: "catatonia-associated", sec: "s2-catatonia",
+    "for": "Catatonia associated with another mental disorder: the 12 signs of Criterion A",
+    letters: [
+      ["G", "Grimacing", ""],
+      ["M", "Mannerism", "Odd caricature of normal actions"],
+      ["A", "Agitation", "Not influenced by external stimuli"],
+      ["N", "Negativism", "Opposing or not responding to instructions"],
+      ["S", "Stupor", "No psychomotor activity, no active relating"],
+      ["W", "Waxy flexibility", "Slight, even resistance to being positioned"],
+      ["E", "Echolalia", "Mimicking speech"],
+      ["E", "Echopraxia", "Mimicking movements"],
+      ["P", "Posturing", "Holding a posture against gravity, spontaneously"],
+      ["S", "Stereotypy", "Repetitive, non-goal-directed movements"],
+      ["M", "Mutism", ""],
+      ["C", "Catalepsy", "Passively induced posture held"]
+    ],
+    caveat: "**Three or more** of the 12 are needed, and there is **no duration** requirement. Code the associated mental disorder **first**, then **F06.1**; the same 12 signs define catatonic disorder due to another medical condition.",
+    source: "Kadiyala 2020, General Psychiatry 33:e100109 (CC BY-NC 4.0)"
   }
 ]);

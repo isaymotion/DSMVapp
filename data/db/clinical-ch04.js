@@ -1,8 +1,10 @@
 /* Chapter 4 clinical extras, merged into the disorder library when the app loads (js/practice.js).
    ask: [criterion, plain-language question, optional tip]   — "How to ask it" on each disorder page
    tx:  treatment bridge, clearly labeled as outside the DSM, linking to the Stahl Study Companion
+        optional sources: [[label, url]] lists the guidelines and labels behind it
         (paths are relative to https://isaymotion.github.io/Stahl/#/)
-   Complaint hub entries (SP.complaintData) are shared across chapters: entries with the same id merge. */
+   Complaint hub entries (SP.complaintData) are shared across chapters: entries with the same id merge.
+   Treatment status checked December 2026 (sources listed per entry). */
 SP.dxExtra = (SP.dxExtra || []).concat([
   {
     id: "mdd",
@@ -22,19 +24,20 @@ SP.dxExtra = (SP.dxExtra || []).concat([
       ["Substances and medical causes", "“What medicines do you take? How much do you drink or use? Any new health problems, such as weight change, feeling cold or a recent stroke?”"]
     ],
     tx: {
-      asOf: "October 2026",
+      asOf: "December 2026",
       first: "Psychotherapy (CBT, interpersonal therapy, behavioral activation) and/or an antidepressant such as an [[stahl:c/ch07/guide/s7-ssri|SSRI]], [[stahl:c/ch07/guide/s7-snri|SNRI]], [[stahl:drugs/bupropion|bupropion]] or [[stahl:drugs/mirtazapine|mirtazapine]]; combine the two for moderate to severe depression.",
       points: [
-        "Give an adequate trial (therapeutic dose for about 4–8 weeks) before judging response; then optimize the dose, switch, or augment.",
+        "Check for early improvement at 2–4 weeks; an adequate trial is a therapeutic dose for at least 4–6 weeks (VA/DoD 2022) before judging response, then optimize the dose, switch or augment.",
         "FDA-approved augmenting agents for MDD include [[stahl:drugs/aripiprazole|aripiprazole]], [[stahl:drugs/brexpiprazole|brexpiprazole]], [[stahl:drugs/cariprazine|cariprazine]] and extended-release [[stahl:drugs/quetiapine|quetiapine]]; [[stahl:drugs/lithium|lithium]] and [[stahl:drugs/thyroid-hormone|thyroid hormone]] are classic options.",
         "**With psychotic features**: an antidepressant plus an antipsychotic, or ECT.",
-        "**ECT** has high response rates in severe, psychotic or catatonic depression and can reduce suicidal drive; lorazepam is also used for catatonia (app guidance; not verified).",
+        "**ECT** has high response rates in severe, psychotic or catatonic depression and is also used when suicidality is severe; lorazepam is the usual first step for catatonia, with ECT if it fails.",
         "Treatment-resistant depression: [[stahl:drugs/esketamine|esketamine]] nasal spray (approved with an oral antidepressant and, since January 2025, as monotherapy), rTMS and ECT.",
         "**Postpartum depression**: [[stahl:drugs/zuranolone|zuranolone]], an oral neuroactive steroid given for 14 days (FDA-approved 2023). Intravenous brexanolone has been discontinued by its manufacturer (FDA approval withdrawn April 2025).",
-        "Mixed features, a family history of bipolar disorder, onset in adolescence or psychotic depression raise the risk of bipolar disorder: screen carefully before an antidepressant alone.",
+        "Mixed features, a family history of bipolar disorder, onset in adolescence or psychotic depression raise the risk of bipolar disorder: ask about past hypomania or mania before an antidepressant alone, and use antidepressants cautiously when mixed features are present (the screening step is app guidance).",
         "Antidepressants carry a boxed warning for suicidal thoughts and behavior in people under 25: monitor closely early in treatment."
       ],
-      stahl: [["Response and remission", "c/ch07/guide/s7-outcomes"], ["SSRIs", "c/ch07/guide/s7-ssri"], ["SNRIs", "c/ch07/guide/s7-snri"], ["Augmentation", "c/ch07/guide/s7-augment-sda"], ["Ketamine and esketamine", "c/ch07/guide/s7-ketamine"], ["Neuroactive steroids", "c/ch07/guide/s7-neurosteroids"], ["Symptom-based choice", "c/ch06/guide/s6-algorithm"]]
+      stahl: [["Response and remission", "c/ch07/guide/s7-outcomes"], ["SSRIs", "c/ch07/guide/s7-ssri"], ["SNRIs", "c/ch07/guide/s7-snri"], ["Augmentation", "c/ch07/guide/s7-augment-sda"], ["Ketamine and esketamine", "c/ch07/guide/s7-ketamine"], ["Neuroactive steroids", "c/ch07/guide/s7-neurosteroids"], ["Symptom-based choice", "c/ch06/guide/s6-algorithm"]],
+      sources: [["CANMAT 2023 depression guideline", "https://pmc.ncbi.nlm.nih.gov/articles/PMC11351064/"], ["NICE NG222, depression in adults", "https://www.nice.org.uk/guidance/NG222/chapter/recommendations"], ["VA/DoD MDD guideline (2022)", "https://www.healthquality.va.gov/guidelines/MH/mdd/VADoDMDDCPG_ProviderSummary_Final_508_updated.pdf"], ["FDA: zuranolone for postpartum depression (2023)", "https://www.fda.gov/news-events/press-announcements/fda-approves-first-oral-treatment-postpartum-depression"], ["Spravato monotherapy approval (Jan 2025)", "https://www.jnj.com/innovativemedicine/us/news-center/neuroscience/spravato-esketamine-approved-in-the-u-s-as-the-first-and-only-monotherapy-for-adults-with-treatment-resistant-depression"], ["Federal Register: Zulresso approval withdrawn (2025)", "https://www.govinfo.gov/content/pkg/FR-2025-03-14/html/2025-04101.htm"], ["NHS Scotland catatonia guideline", "https://www.rightdecisions.scot.nhs.uk/catatonia-bundle-and-guideline/catatonia-guideline/treatment"], ["CANMAT/ISBD bipolar update (2023)", "https://pmc.ncbi.nlm.nih.gov/articles/PMC11058959/"]]
     }
   },
   {
@@ -47,14 +50,15 @@ SP.dxExtra = (SP.dxExtra || []).concat([
       ["Onset", "“How old were you when this started?”", "Before 21 = early onset."]
     ],
     tx: {
-      asOf: "October 2026",
-      first: "An antidepressant combined with psychotherapy; in chronic depression the combination tends to work better than either alone. CBASP (cognitive behavioral analysis system of psychotherapy) was developed specifically for chronic depression.",
+      asOf: "December 2026",
+      first: "An antidepressant, psychotherapy, or both. The combination is often recommended, but trials do not consistently show it beating medication alone (meta-analysis, 2012). CBASP (cognitive behavioral analysis system of psychotherapy) was developed specifically for chronic depression.",
       points: [
-        "The same antidepressants as for MDD are used; response is often slower, so allow full trials (app guidance; not verified).",
-        "Treat comorbid anxiety, substance use and personality disorders, which are common and worsen outcome.",
+        "The same antidepressants as for MDD are used, usually an SSRI first.",
+        "Look for and treat comorbid anxiety, substance use and personality disorders; comorbid anxiety is linked to a worse course (the other links are app guidance; not verified).",
         "Long-term maintenance treatment is often needed (app guidance; not verified)."
       ],
-      stahl: [["Response and remission", "c/ch07/guide/s7-outcomes"], ["SSRIs", "c/ch07/guide/s7-ssri"], ["Combining drugs", "c/ch07/guide/s7-combos"]]
+      stahl: [["Response and remission", "c/ch07/guide/s7-outcomes"], ["SSRIs", "c/ch07/guide/s7-ssri"], ["Combining drugs", "c/ch07/guide/s7-combos"]],
+      sources: [["von Wolff et al., combined treatment in chronic depression (2012)", "https://pmc.ncbi.nlm.nih.gov/articles/PMC3496869/"], ["CBASP meta-analysis", "https://pmc.ncbi.nlm.nih.gov/articles/PMC4864084/"], ["StatPearls: dysthymic disorder", "https://www.ncbi.nlm.nih.gov/books/NBK541052"], ["NICE NG222 (chronic depressive symptoms)", "https://www.nice.org.uk/guidance/NG222/chapter/recommendations"]]
     }
   },
   {
@@ -68,14 +72,15 @@ SP.dxExtra = (SP.dxExtra || []).concat([
       ["Child’s own view", "To the child: “What makes you so angry? How do you feel most days, even when nothing bad is happening?”"]
     ],
     tx: {
-      asOf: "October 2026",
+      asOf: "December 2026",
       first: "Psychosocial treatment first: parent management training, CBT that targets irritability and frustration, and school supports.",
       points: [
-        "Treat comorbid ADHD; stimulants often reduce irritability as well.",
-        "No medication is FDA-approved for DMDD. SSRIs are studied for irritability; antipsychotics such as risperidone or aripiprazole are reserved for severe aggression, with metabolic monitoring.",
+        "Treat comorbid ADHD; stimulants may also reduce irritability.",
+        "No medication is FDA-approved for DMDD. SSRIs are studied for irritability; antipsychotics such as risperidone or aripiprazole are usually tried only after other approaches fail, for severe aggression, with metabolic monitoring.",
         "DMDD is not pediatric bipolar disorder: it is not treated as such."
       ],
-      stahl: [["ADHD and stimulants", "c/ch11/guide"], ["SSRIs", "c/ch07/guide/s7-ssri"]]
+      stahl: [["ADHD and stimulants", "c/ch11/guide"], ["SSRIs", "c/ch07/guide/s7-ssri"]],
+      sources: [["NIMH: disruptive mood dysregulation disorder", "https://www.nimh.nih.gov/health/publications/disruptive-mood-dysregulation-disorder"], ["AACAP Facts for Families: DMDD", "https://www.aacap.org/AACAP/Families_and_Youth/Facts_for_Families/FFF-Guide/Disruptive-Mood-Dysregulation-Disorder-_DMDD_-110.aspx"]]
     }
   },
   {
@@ -89,14 +94,15 @@ SP.dxExtra = (SP.dxExtra || []).concat([
       ["Hormones and medications", "“Do you take hormonal contraception or other hormones?”", "Symptoms that begin with a hormone treatment suggest a medication cause."]
     ],
     tx: {
-      asOf: "October 2026",
+      asOf: "December 2026",
       first: "An SSRI, taken daily or only in the luteal phase; [[stahl:drugs/fluoxetine|fluoxetine]], [[stahl:drugs/sertraline|sertraline]] and controlled-release [[stahl:drugs/paroxetine|paroxetine]] are FDA-approved for PMDD. SSRIs often work within days in PMDD.",
       points: [
         "A drospirenone–ethinyl estradiol combined oral contraceptive is FDA-approved for PMDD in women who also want contraception.",
         "CBT improves affective symptoms (ACOG), alone or with medication.",
         "Severe, refractory cases: ovulation suppression with a GnRH agonist (with add-back hormones), after specialist review."
       ],
-      stahl: [["SSRIs", "c/ch07/guide/s7-ssri"], ["Fluoxetine", "drugs/fluoxetine"]]
+      stahl: [["SSRIs", "c/ch07/guide/s7-ssri"], ["Fluoxetine", "drugs/fluoxetine"]],
+      sources: [["AAFP summary of the ACOG premenstrual disorders guideline (2024)", "https://www.aafp.org/pubs/afp/issues/2024/1200/practice-guidelines-premenstrual-disorders.html"], ["Yaz label (DailyMed)", "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=077bf6ff-afb8-4cb7-9faa-fbb6fd9f037f"], ["Sarafem prescribing information", "https://www.drugs.com/pro/sarafem-tablets.html"], ["SSRI indication dates incl. Zoloft PMDD 2002 (PMC table)", "https://pmc.ncbi.nlm.nih.gov/articles/PMC2719790/table/T1"], ["Paxil CR PMDD approval (2003)", "https://pink.citeline.com/PS002365/GSK-Paxil-CR-PMDD-approval"]]
     }
   },
   {
@@ -108,14 +114,15 @@ SP.dxExtra = (SP.dxExtra || []).concat([
       ["Persistence", "“Since you stopped, has the low mood eased?”", "Persistence about 1 month after withdrawal or intoxication ends suggests an independent disorder."]
     ],
     tx: {
-      asOf: "October 2026",
+      asOf: "December 2026",
       first: "Stop or reduce the causative substance or medication, and treat the substance use disorder.",
       points: [
         "Reassess after about a month of abstinence: depression that persists is likely independent and needs its own treatment.",
         "Treat sooner if symptoms are severe or suicidal; suicide attempts are more frequent in people with possible alcohol use disorder who have depressive episodes, induced or independent (p. 205).",
         "Medication causes such as interferon or corticosteroids: weigh dose changes or alternatives with the prescriber."
       ],
-      stahl: [["Addiction", "c/ch13/guide"]]
+      stahl: [["Addiction", "c/ch13/guide"]],
+      sources: [["Alcohol use disorder with depressive and anxiety symptoms (J Clin Psychiatry)", "https://www.psychiatrist.com/jcp/alcohol-use-disorder-co-occurring-with-depressive-and-anxiety-symptoms/"]]
     }
   },
   {
@@ -127,13 +134,14 @@ SP.dxExtra = (SP.dxExtra || []).concat([
       ["Tests", "Check TSH and other tests guided by the history and examination."]
     ],
     tx: {
-      asOf: "October 2026",
+      asOf: "December 2026",
       first: "Treat the underlying medical condition (for example, thyroid replacement), then reassess mood.",
       points: [
-        "Antidepressants may help (e.g., a small benefit in poststroke depression, with more side effects; Cochrane 2020); choose with drug interactions and medical safety in mind.",
+        "Antidepressants may help (e.g., a small benefit in poststroke depression, with more side effects, all on very low-certainty evidence; Cochrane 2020); choose with drug interactions and medical safety in mind.",
         "Coordinate with the treating physician, since some treatments for the medical illness can themselves cause depression."
       ],
-      stahl: [["SSRIs", "c/ch07/guide/s7-ssri"], ["Inflammation and depression", "c/ch06/guide/s6-inflammation"]]
+      stahl: [["SSRIs", "c/ch07/guide/s7-ssri"], ["Inflammation and depression", "c/ch06/guide/s6-inflammation"]],
+      sources: [["Cochrane 2020, depression after stroke (abstract)", "https://pesquisa.bvsalud.org/perinatal/resource/es/mdl-31989584"], ["University of Oxford news on the Cochrane review (2020)", "https://www.ox.ac.uk/news/2020-02-01-treating-depression-important-after-stroke-caution-may-be-needed"]]
     }
   },
   {
@@ -143,7 +151,7 @@ SP.dxExtra = (SP.dxExtra || []).concat([
       ["Symptom count", "“During those spells, how are your sleep, appetite, energy, concentration and interest?”", "Fewer than five symptoms for 2 weeks or more = depressive episode with insufficient symptoms."]
     ],
     tx: {
-      asOf: "October 2026",
+      asOf: "December 2026",
       first: "Treat according to severity and impairment; psychotherapy is usually first (app guidance; not verified).",
       points: ["Follow up: some presentations evolve into major depressive or bipolar disorder (app guidance; not verified)."],
       stahl: [["Symptom-based choice", "c/ch06/guide/s6-algorithm"]]
@@ -152,7 +160,7 @@ SP.dxExtra = (SP.dxExtra || []).concat([
   {
     id: "unspecified-depressive",
     tx: {
-      asOf: "October 2026",
+      asOf: "December 2026",
       first: "Stabilize and gather more information; treat according to severity and safety until a specific diagnosis can be made (app guidance; not verified).",
       points: ["Revisit the diagnosis as the history, collateral information and course become clearer (app guidance)."],
       stahl: []

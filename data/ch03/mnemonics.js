@@ -13,7 +13,8 @@ SP.add("ch03", "mnemonics", [
       ["S", "Sleep, decreased need", "Feels rested after little sleep (not insomnia)"],
       ["T", "Talkativeness", "More talkative than usual, or pressure to keep talking"]
     ],
-    caveat: "DIGFAST lists only the B symptoms. First you need a distinct period of **abnormally elevated, expansive or irritable mood and increased energy or activity**, then **3** B symptoms (**4** if the mood is only irritable). Mania lasts **≥1 week** (any duration if hospitalized); hypomania **≥4 consecutive days**."
+    caveat: "DIGFAST lists only the B symptoms. First you need a distinct period of **abnormally elevated, expansive or irritable mood and increased energy or activity**, then **3** B symptoms (**4** if the mood is only irritable). Mania lasts **≥1 week** (any duration if hospitalized); hypomania **≥4 consecutive days**.",
+    source: "Ghaemi 2000 (credited to William Falk), via Kadiyala 2020, General Psychiatry 33:e100109 (CC BY-NC 4.0)"
   },
   {
     id: "m3-02", short: "Depression ≥2 weeks; cyclothymia 2 years (1 in youth)", name: "Hypo 4, Mania 7", original: true, dx: "bipolar-ii", sec: "s3-hypomanic",
@@ -48,6 +49,21 @@ SP.add("ch03", "mnemonics", [
       ["P", "Psychomotor", "Agitation or retardation observable by others"],
       ["S", "Suicidality", "Recurrent thoughts of death, suicidal ideation, a plan or an attempt"]
     ],
-    caveat: "A common teaching mnemonic, not part of the manual. Add **depressed mood** to make nine; **five** are needed for **2 weeks**, and one must be depressed mood or loss of interest or pleasure."
+    caveat: "A common teaching mnemonic, not part of the manual. Add **depressed mood** to make nine; **five** are needed for **2 weeks**, and one must be depressed mood or loss of interest or pleasure.",
+    source: "Bost 1997 and Carlat 1998 (credited to Carey Gross), via Kadiyala 2020, General Psychiatry 33:e100109 (CC BY-NC 4.0)"
+  },
+  {
+    id: "m3-05", short: "Full mania or hypomania + 3 of 6 depressive symptoms", name: "SIG E DR", dx: "bipolar-i", sec: "s3-spec-anxious-mixed",
+    "for": "Manic or hypomanic episode, with mixed features: the six depressive symptoms",
+    letters: [
+      ["S", "Suicidal thoughts", "Recurrent thoughts of death or suicidal ideation, plan or attempt"],
+      ["I", "Interest decreased", "Diminished interest or pleasure"],
+      ["G", "Guilt", "Or feelings of worthlessness"],
+      ["E", "Energy decreased", "Fatigue or loss of energy"],
+      ["D", "Depressed", "Prominent dysphoria or depressed mood"],
+      ["R", "Retarded", "Psychomotor retardation"]
+    ],
+    caveat: "Needs **three or more** on the **majority of days** of a full manic or hypomanic episode, **observable by others** and a change from usual. Insomnia, agitation, poor concentration and appetite change are **not** counted; if full mania and depression coexist, diagnose a **manic episode with mixed features**.",
+    source: "Kadiyala 2020, General Psychiatry 33:e100109 (CC BY-NC 4.0)"
   }
 ]);
