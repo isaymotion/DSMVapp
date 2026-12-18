@@ -194,5 +194,32 @@ SP.add("ch07", "mnemonics", [
     ],
     caveat: "B is distress **and/or** impairment. DSM-5-TR also excludes **prolonged grief disorder** in D. Specify the **subtype** (six, with codes) and **acute** (<6 months) or **persistent/chronic**.",
     source: "Kadiyala 2020 (modified from Rosenberg 2002), General Psychiatry 33:e100109 (CC BY-NC 4.0)"
+  },
+  {
+    id: "m7-15", short: "B ≥1, C ≥1, D ≥2, E ≥2; more than 1 month", name: "FIGHT", dx: "ptsd", sec: "s7-ptsd-criteria",
+    "for": "PTSD: the trauma and the four symptom clusters",
+    letters: [
+      ["F", "Flight", "Avoidance of trauma memories or external reminders (C)"],
+      ["I", "Intrusive symptoms", "Memories, nightmares, flashbacks, distress or bodily reactions at cues (B)"],
+      ["G", "Gloomy cognitions", "Negative changes in thinking and mood after the trauma (D)"],
+      ["H", "Hypervigilance", "Stands for the arousal cluster: irritability or outbursts, recklessness, hypervigilance, startle, poor concentration, sleep trouble (E)"],
+      ["T", "Trauma", "Exposure to actual or threatened death, serious injury or sexual violence (A)"]
+    ],
+    caveat: "Written for DSM-5, FIGHT names Criteria A–E but not the counts (**≥1** intrusion, **≥1** avoidance, **≥2** cognition/mood, **≥2** arousal), the duration (**more than 1 month**, F), distress or impairment (G) or the substance/medical exclusion (H). Children **6 and younger** have separate criteria.",
+    source: "Bernadino & Nelson 2017, Current Psychiatry 16(8):17; listed in Kadiyala 2020, General Psychiatry 33:e100109"
+  },
+  {
+    id: "m7-16", short: "DSM-III-R era; more than 1 month", name: "DREAMS", dx: "ptsd", sec: "s7-ptsd-criteria",
+    "for": "PTSD: the core features (DSM-III-R version)",
+    letters: [
+      ["D", "Disinterest in usual activities", "Markedly reduced interest or participation (one D item)"],
+      ["R", "Re-experience", "Intrusive memories, nightmares, flashbacks (B)"],
+      ["E", "Event preceding symptoms", "The traumatic event (A)"],
+      ["A", "Avoidance", "Of trauma memories or reminders (C)"],
+      ["M", "Month or more of symptoms", "DSM-5-TR: more than 1 month (F)"],
+      ["S", "Sympathetic arousal", "Increased arousal and reactivity (E)"]
+    ],
+    caveat: "A **DSM-III-R** aid. DSM-5-TR narrows the event to **actual or threatened death, serious injury or sexual violence**, and adds a full **negative cognitions and mood** cluster (**≥2 of 7**), of which disinterest is only one item; arousal is behavioral as well as physiological (irritability, **reckless behavior**). Distress or impairment and the exclusion are also missing.",
+    source: "Short et al. 1992, Hosp Community Psychiatry 43:642–4, as reproduced in Caplan & Stern 2008, Current Psychiatry 7(10):27–33; listed in Kadiyala 2020, General Psychiatry 33:e100109"
   }
 ]);

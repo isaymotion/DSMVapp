@@ -207,5 +207,179 @@ SP.add("ch18", "mnemonics", [
     ],
     caveat: "The pattern must deviate from the person’s **culture** in **two or more** of the four areas. The mnemonic omits **E** (not better explained by another mental disorder) and **F** (not due to a substance or medical condition). Under 18, traits must last **at least 1 year**, and antisocial PD is **never** diagnosed before 18.",
     source: "Kadiyala 2020, General Psychiatry 33:e100109 (CC BY-NC 4.0)"
+  },
+  {
+    id: "m18-15", short: "4 of 7", name: "SIR SAFE", dx: "schizoid-pd", sec: "s18-schizoid",
+    "for": "Schizoid personality disorder",
+    letters: [
+      ["S", "Solitary", "Almost always chooses solitary activities (A2)"],
+      ["I", "Indifferent to praise or criticism", "(A6)"],
+      ["R", "Relationships: no interest", "Neither desires nor enjoys close relationships, including family (A1)"],
+      ["S", "Sexual experiences: little interest", "(A3)"],
+      ["A", "Activities: few give pleasure", "(A4)"],
+      ["F", "Friends: none close", "Other than first-degree relatives (A5)"],
+      ["E", "Emotionally cold", "Detachment or flattened affect (A7)"]
+    ],
+    caveat: "All seven A items; **four or more** are needed. SIR SAFE omits **Criterion B**: not only during schizophrenia, a mood disorder with psychotic features, another psychotic disorder or **autism**, and not due to a medical condition. **F60.1**.",
+    source: "As reproduced by Brainscape; attributed to Robinson 2001 in Kadiyala 2020, General Psychiatry 33:e100109 (original not seen)"
+  },
+  {
+    id: "m18-16", short: "5 of 9", name: "DESPAIRER", dx: "borderline-pd", sec: "s18-borderline",
+    "for": "Borderline personality disorder",
+    letters: [
+      ["D", "Disturbance of identity", "Unstable self-image or sense of self (3)"],
+      ["E", "Emotionally labile", "Reactive mood swings lasting hours (6)"],
+      ["S", "Suicidal behavior", "Recurrent suicidal behavior, gestures, threats or self-harm (5)"],
+      ["P", "Paranoia or dissociation", "Transient, stress-related (9)"],
+      ["A", "Abandonment (fear of)", "Frantic efforts to avoid real or imagined abandonment (1)"],
+      ["I", "Impulsive", "In at least two self-damaging areas (4)"],
+      ["R", "Relationships unstable", "Intense, swinging between idealization and devaluation (2)"],
+      ["E", "Emptiness", "Chronic (7)"],
+      ["R", "Rage (inappropriate)", "Intense anger or difficulty controlling it (8)"]
+    ],
+    caveat: "One letter per criterion, all nine; **five or more** are needed. Impulsivity must be in **two or more** areas and does **not** include the suicidal or self-harm behavior, which counts only under criterion 5. **F60.3**.",
+    source: "Caplan, in Caplan & Stern 2008, Current Psychiatry 7(10):27–33; listed in Kadiyala 2020, General Psychiatry 33:e100109"
+  },
+  {
+    id: "m18-17", short: "5 of 9", name: "I DESPAIRR", dx: "borderline-pd", sec: "s18-borderline",
+    "for": "Borderline personality disorder",
+    letters: [
+      ["I", "Identity disturbance", "Unstable self-image or sense of self (3)"],
+      ["D", "Disordered mood", "Affective instability, reactive (6)"],
+      ["E", "Emptiness", "Chronic (7)"],
+      ["S", "Suicidality or self-harm", "Recurrent (5)"],
+      ["P", "Paranoia or dissociation under stress", "Transient (9)"],
+      ["A", "Abandonment fears", "Frantic efforts to avoid it, real or imagined (1)"],
+      ["I", "Impulsivity", "In at least two self-damaging areas (4)"],
+      ["R", "Rage", "Intense, inappropriate anger (8)"],
+      ["R", "Relationship instability", "Idealization and devaluation (2)"]
+    ],
+    caveat: "Nine letters for the nine criteria; **five or more** are needed. The paranoia or dissociation must be **transient and stress-related**. **F60.3**.",
+    source: "As reproduced by The Carlat Report (2017 IDESPAIRR table); attributed to Carlat 1998, Am Fam Physician 58:1617–24, in Kadiyala 2020, General Psychiatry 33:e100109 (original not seen)"
+  },
+  {
+    id: "m18-18", short: "Recognition cue, not the 5 of 9", name: "DARE", dx: "borderline-pd", sec: "s18-borderline",
+    "for": "Borderline personality disorder: spotting the clinical picture",
+    letters: [
+      ["D", "Depression, Destruction, Denial", "Low mood; self-destructive acts; denial of problems"],
+      ["A", "Anger, Abandonment, Abuse", "Intense anger; fear of abandonment; history of abuse"],
+      ["R", "Relationships, Regrets, Repetition", "Unstable relationships; regret after impulsive acts; repeated patterns"],
+      ["E", "Extremes, Emergencies, Ennui", "All-or-nothing swings; repeated crises; chronic emptiness"]
+    ],
+    caveat: "DARE is a **recognition aid**, not the criteria list: **depression**, **denial**, **abuse history**, regrets and repetition are not DSM-5-TR criteria, and identity disturbance and stress-related paranoia or dissociation are missing. Diagnosis still needs **five of the nine** criteria. **F60.3**.",
+    source: "Roth 2007, Current Psychiatry 6:112; listed in Kadiyala 2020, General Psychiatry 33:e100109"
+  },
+  {
+    id: "m18-19", short: "5 of 9", name: "AM SUICIDE", dx: "borderline-pd", sec: "s18-borderline",
+    "for": "Borderline personality disorder",
+    letters: [
+      ["A", "Abandonment fears", "Frantic efforts to avoid real or imagined abandonment (1)"],
+      ["M", "Mood instability", "Reactive, lasting hours (6)"],
+      ["S", "Suicidal or self-mutilating behavior", "Recurrent (5)"],
+      ["U", "Unstable, intense relationships", "Idealization and devaluation (2)"],
+      ["I", "Impulsivity", "In at least two self-damaging areas (4)"],
+      ["C", "Control of anger lacking", "Intense, inappropriate anger (8)"],
+      ["I", "Identity disturbance", "Unstable self-image (3)"],
+      ["D", "Dissociative or paranoid symptoms", "Transient, stress-related (9)"],
+      ["E", "Emptiness", "Chronic (7)"]
+    ],
+    caveat: "All nine criteria; **five or more** are needed. The wording is DSM-IV era but the nine items are unchanged in DSM-5-TR. **F60.3**.",
+    source: "As reproduced by Knowmedge; attributed to Pinkofsky 1997 in Kadiyala 2020, General Psychiatry 33:e100109 (original not seen)"
+  },
+  {
+    id: "m18-20", short: "6 letters, 9 criteria; 5 needed", name: "PRAISE", dx: "borderline-pd", sec: "s18-borderline",
+    "for": "Borderline personality disorder",
+    letters: [
+      ["P", "Paranoid ideas", "Transient, stress-related; or severe dissociation (9)"],
+      ["R", "Relationship instability", "Idealization and devaluation (2)"],
+      ["A", "Anger, affective instability, abandonment fears", "Three criteria in one letter (8, 6, 1)"],
+      ["I", "Impulsivity or identity disturbance", "Two criteria in one letter (4, 3)"],
+      ["S", "Suicidal behavior", "Recurrent, including self-harm (5)"],
+      ["E", "Emptiness", "Chronic (7)"]
+    ],
+    caveat: "Six letters hold all **nine** criteria, so count **criteria, not letters**: **five or more** are needed. P should include **dissociative** symptoms as well as paranoid ideas. Not to be confused with the histrionic **PRAISE ME**. **F60.3**.",
+    source: "As reproduced by WikiDoc; attributed to Mahari 2006 in Kadiyala 2020, General Psychiatry 33:e100109 (original not seen)"
+  },
+  {
+    id: "m18-21", short: "5 of 8", name: "ACTRESSS", dx: "histrionic-pd", sec: "s18-histrionic",
+    "for": "Histrionic personality disorder",
+    letters: [
+      ["A", "Appearance focused", "Uses physical appearance to draw attention (4)"],
+      ["C", "Center of attention", "Uncomfortable when not (1)"],
+      ["T", "Theatrical", "Exaggerated emotional expression (6)"],
+      ["R", "Relationships believed more intimate than they are", "(8)"],
+      ["E", "Easily influenced", "Suggestible (7)"],
+      ["S", "Seductive behavior", "Inappropriately seductive or provocative (2)"],
+      ["S", "Shallow emotions", "Rapidly shifting (3)"],
+      ["S", "Speech impressionistic and vague", "Lacking detail (5)"]
+    ],
+    caveat: "One letter per criterion, all eight; **five or more** are needed. Seeks **any** attention, whereas narcissistic PD seeks **admiration**. **F60.4**.",
+    source: "Caplan, in Caplan & Stern 2008, Current Psychiatry 7(10):27–33; listed in Kadiyala 2020, General Psychiatry 33:e100109 (which cites a different paper)"
+  },
+  {
+    id: "m18-22", short: "5 of 9", name: "SPE3CIAL", dx: "narcissistic-pd", sec: "s18-narcissistic",
+    "for": "Narcissistic personality disorder",
+    letters: [
+      ["S", "Special", "Believes they are unique; associates only with high-status people (3)"],
+      ["P", "Preoccupied with fantasies", "Of success, power, brilliance, beauty, ideal love (2)"],
+      ["E", "Envious", "Or believes others envy them (8)"],
+      ["E", "Entitlement", "(5)"],
+      ["E", "Excessive admiration required", "(4)"],
+      ["C", "Conceited", "Grandiose sense of self-importance (1)"],
+      ["I", "Interpersonal exploitation", "(6)"],
+      ["A", "Arrogant", "Haughty (9)"],
+      ["L", "Lacks empathy", "(7)"]
+    ],
+    caveat: "Written for DSM-IV, but the nine items still match DSM-5-TR one to one; **five or more** are needed. Same nine items as the app’s **SPECIAL ME** (m18-08), with three E’s in place of the “ME”. **F60.81**.",
+    source: "As reproduced by an Illinois State University course page; attributed to Pinkofsky 1997, Psychiatr Serv 48:1197–8, in Kadiyala 2020, General Psychiatry 33:e100109 (original not seen)"
+  },
+  {
+    id: "m18-23", short: "5 of 9", name: "GRANDIOSE", dx: "narcissistic-pd", sec: "s18-narcissistic",
+    "for": "Narcissistic personality disorder",
+    letters: [
+      ["G", "Grandiose", "Sense of self-importance (1)"],
+      ["R", "Requires attention", "Read as: requires excessive admiration (4)"],
+      ["A", "Arrogant", "Haughty (9)"],
+      ["N", "Need to be special", "Unique; associates with high-status people (3)"],
+      ["D", "Dreams of success and power", "Fantasies of brilliance, beauty, ideal love (2)"],
+      ["I", "Interpersonally exploitative", "(6)"],
+      ["O", "Others (unable to recognize feelings or needs of)", "Lacks empathy (7)"],
+      ["S", "Sense of entitlement", "(5)"],
+      ["E", "Envious", "Or believes others envy them (8)"]
+    ],
+    caveat: "All nine criteria; **five or more** are needed. **R** is better read as **admiration**: needing mere attention points toward **histrionic** PD. **F60.81**.",
+    source: "Kim, Swanson & Caplan 2007, Underground Clinical Vignettes Step 2: Psychiatry, as reproduced in Caplan & Stern 2008, Current Psychiatry 7(10):27–33; listed in Kadiyala 2020, General Psychiatry 33:e100109"
+  },
+  {
+    id: "m18-24", short: "4 of 8", name: "LAW FIRMS", dx: "ocpd", sec: "s18-ocpd",
+    "for": "Obsessive-compulsive personality disorder",
+    letters: [
+      ["L", "Loses the point of the activity", "Preoccupied with details, rules, lists, order (1)"],
+      ["A", "Ability to complete tasks compromised", "By perfectionism (2)"],
+      ["W", "Worthless objects kept", "Cannot discard worn-out items without sentimental value (5)"],
+      ["F", "Friendships and leisure excluded", "By devotion to work, not explained by economic need (3)"],
+      ["I", "Inflexible", "Overconscientious about morality, ethics or values (4)"],
+      ["R", "Reluctant to delegate", "Unless others do it their way (6)"],
+      ["M", "Miserly", "Toward self and others; hoards money (7)"],
+      ["S", "Stubbornness", "And rigidity (8)"]
+    ],
+    caveat: "All eight criteria; **four or more** are needed. DSM-5-TR qualifies two: devotion to work is **not explained by economic necessity**, and moral rigidity is **not explained by cultural or religious identification**. True obsessions or compulsions point to **OCD**, which can coexist. **F60.5**.",
+    source: "As reproduced by an Illinois State University course page; attributed there to Pinkofsky 1997, Psychiatr Serv 48:1197–8; listed in Kadiyala 2020, General Psychiatry 33:e100109 (original not seen)"
+  },
+  {
+    id: "m18-25", short: "4 of 8", name: "SCRIMPER", dx: "ocpd", sec: "s18-ocpd",
+    "for": "Obsessive-compulsive personality disorder",
+    letters: [
+      ["S", "Stubborn", "Rigidity (8)"],
+      ["C", "Cannot discard worthless objects", "Even without sentimental value (5)"],
+      ["R", "Rule obsessed", "Preoccupied with details, rules, lists, order; the point is lost (1)"],
+      ["I", "Inflexible", "Overconscientious about morality, ethics or values (4)"],
+      ["M", "Miserly", "Toward self and others (7)"],
+      ["P", "Perfectionistic", "Interferes with finishing tasks (2)"],
+      ["E", "Excludes leisure due to devotion to work", "Not explained by economic need (3)"],
+      ["R", "Reluctant to delegate", "Unless others do it their way (6)"]
+    ],
+    caveat: "One letter per criterion, all eight; **four or more** are needed. “Inflexible” here means the **moral** rigidity of criterion 4; general rigidity is criterion 8 (S). No true obsessions or compulsions (that is **OCD**, which can coexist). **F60.5**.",
+    source: "Caplan, in Caplan & Stern 2008, Current Psychiatry 7(10):27–33; listed in Kadiyala 2020, General Psychiatry 33:e100109"
   }
 ]);

@@ -65,5 +65,50 @@ SP.add("ch03", "mnemonics", [
     ],
     caveat: "Needs **three or more** on the **majority of days** of a full manic or hypomanic episode, **observable by others** and a change from usual. Insomnia, agitation, poor concentration and appetite change are **not** counted; if full mania and depression coexist, diagnose a **manic episode with mixed features**.",
     source: "Kadiyala 2020, General Psychiatry 33:e100109 (CC BY-NC 4.0)"
+  },
+  {
+    id: "m3-06", short: "Elevated/irritable mood + energy, then 3 (4 if only irritable) for ≥1 week; the small e’s are fillers", name: "DeTeR the HIGH", dx: "bipolar-i", sec: "s3-manic",
+    "for": "Manic episode: the Criterion B symptoms",
+    letters: [
+      ["D", "Distractibility", "Attention drawn too easily to unimportant stimuli"],
+      ["T", "Talkativeness", "More talkative than usual, or pressure to keep talking"],
+      ["R", "Reckless behavior", "Risky activities with painful consequences: spending sprees, foolish investments"],
+      ["H", "Hyposomnia", "Decreased need for sleep: feels rested after little sleep"],
+      ["I", "Ideas that race", "Flight of ideas or the feeling that thoughts are racing"],
+      ["G", "Grandiosity", "Inflated self-esteem"],
+      ["H", "Hypersexuality", "Sexual indiscretions or increased sexual activity"]
+    ],
+    caveat: "Lists only B symptoms: first comes a distinct period of **abnormally elevated, expansive or irritable mood and increased energy or activity**. **Increased goal-directed activity or psychomotor agitation** has no letter of its own; hypersexuality covers only part of it and of the risky-activity item. Hyposomnia means **decreased need for sleep**, not insomnia; mania lasts **≥1 week** (any duration if hospitalized).",
+    source: "Carey Gross, in Caplan & Stern 2008, Current Psychiatry 7(10):27–33; listed in Kadiyala 2020, General Psychiatry 33:e100109"
+  },
+  {
+    id: "m3-07", short: "Elevated/irritable mood + energy, then 3 (4 if only irritable) for ≥4 days", name: "TAD HIGH", dx: "bipolar-ii", sec: "s3-hypomanic",
+    "for": "Hypomanic episode: the seven Criterion B symptoms",
+    letters: [
+      ["T", "Talkative", "More talkative than usual, or pressure to keep talking"],
+      ["A", "Attention deficit", "Distractibility"],
+      ["D", "Decreased need for sleep", "Feels rested after little sleep (not insomnia)"],
+      ["H", "High self-esteem", "Or grandiosity"],
+      ["I", "Ideas that race", "Flight of ideas or racing thoughts"],
+      ["G", "Goal-directed activity increased", "Socially, at work or school, or sexually; or psychomotor agitation"],
+      ["H", "High-risk activity", "Spending sprees, sexual indiscretions, foolish investments"]
+    ],
+    caveat: "All **seven** B symptoms are here, but not the core **elevated, expansive or irritable mood with increased energy**. Hypomania needs **3** (**4** if only irritable) for **≥4 consecutive days**, a change observable by others, and **no** marked impairment, hospitalization or psychosis (any of those makes it mania).",
+    source: "Caplan & Stern 2008, Current Psychiatry 7(10):27–33; listed in Kadiyala 2020, General Psychiatry 33:e100109"
+  },
+  {
+    id: "m3-08", short: "Elevated/irritable mood + energy, then 3 (4 if only irritable) for ≥4 days", name: "FLIGHTY", dx: "bipolar-ii", sec: "s3-hypomanic",
+    "for": "Hypomanic episode: the seven Criterion B symptoms",
+    letters: [
+      ["F", "Flight of ideas", "Or the feeling that thoughts are racing"],
+      ["L", "Lacking attention", "Distractible"],
+      ["I", "Insomnia", "Meaning decreased need for sleep"],
+      ["G", "Grandiosity", "Inflated self-esteem"],
+      ["H", "Hyperactive", "Increased goal-directed activity or psychomotor agitation"],
+      ["T", "Talkative", "Or pressured speech"],
+      ["Y", "Yearnings", "Excessive pleasurable activities with risky consequences"]
+    ],
+    caveat: "All **seven** B symptoms are covered, but not the core **elevated, expansive or irritable mood with increased energy**. “Insomnia” must be **decreased need for sleep** (rested after little sleep), not sleeplessness with fatigue. Hypomania needs **3** (**4** if only irritable) for **≥4 consecutive days**, without marked impairment, hospitalization or psychosis.",
+    source: "Wagner 2007, Current Psychiatry 6:116; listed in Kadiyala 2020, General Psychiatry 33:e100109"
   }
 ]);

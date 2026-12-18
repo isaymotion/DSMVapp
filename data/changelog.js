@@ -9,6 +9,15 @@
    and "Latest version <Month YYYY>" in the footer (index.html), data/app-meta.js and README.md. */
 window.APP_CHANGELOG = [
   {
+    version: '62.0.0',
+    date: '2026-12-18',
+    title: '53 more published mnemonics, looked up at their sources',
+    items: [
+      { type: 'content', text: 'Added 53 published mnemonics that the Kadiyala review (General Psychiatry, 2020) lists by name only, with their letters looked up at the original publications where these could be read: C GASP DIE and DEPRESSION (depression), DeTeR the HIGH, TAD HIGH and FLIGHTY (mania and hypomania), Worry WARTS, WATCHERS, MR FISC and Macbeth Frets (generalized anxiety), FIGHT and DREAMS (PTSD), CONVERSION, A SLIME-posture (catatonia screen), The Wise Know and DRiNK TWO 6 PACK (substance use), ten intoxication and withdrawal mnemonics from Pinkofsky and Reeves (SAM’S GIN, PAST NITE, MEAT, MAP STAND, DISTORT, DISRUPTS GLOBE, SAD, ARMY FINDS, A CODE BLUE, PANTS), and DESPAIRER, I DESPAIRR, DARE, ACTRESSS, SPE3CIAL, GRANDIOSE, LAW FIRMS and SCRIMPER (personality disorders). Each has a DSM check that says what DSM-5-TR changed or what the mnemonic leaves out.', href: '#/mnemonics', link: 'Open Mnemonics' },
+      { type: 'content', text: 'Twenty of the 53 could only be read on study sites, not in the cited book or paper (for example CALL FOR FrEd, RUNS FASTT, WIRED ’N MIRED, RAILS, ACHEWS, PUSH or NAGS, BE SKIM, SIR SAFE, AM SUICIDE). Their Source line says where the letters were seen and ends with “original not seen”.' }
+    ]
+  },
+  {
     version: '61.0.0',
     date: '2026-12-18',
     title: '68 new published mnemonics; Chapter 4 treatment sources',

@@ -93,5 +93,23 @@ SP.add("ch09", "mnemonics", [
     ],
     caveat: "Specify **care-seeking** or **care-avoidant** type. When distressing somatic symptoms are present, consider **somatic symptom disorder** instead.",
     source: "Kadiyala 2020, General Psychiatry 33:e100109 (CC BY-NC 4.0)"
+  },
+  {
+    id: "m9-09", short: "DSM-III-R/IV era; DSM-5-TR is a rule-in diagnosis", name: "CONVERSION", dx: "fnd", sec: "s9-fnd-criteria",
+    "for": "Conversion disorder: the older (DSM-III-R/DSM-IV) features",
+    letters: [
+      ["C", "Conscious control lacking", "Not intentionally produced (an older criterion)"],
+      ["O", "Organic aetiology unproven", "No medical explanation found"],
+      ["N", "Neurological symptoms prevalent", "Altered voluntary motor or sensory function"],
+      ["V", "Verisimilitude to physical illness", "Symptoms resemble a neurological or medical condition"],
+      ["E", "Etiologically", "Read E, R and S together: “etiologically related to stressor”"],
+      ["R", "Related to", ""],
+      ["S", "Stressor", "Psychological factors linked to onset (now only a specifier)"],
+      ["I", "Indifference may occur", "La belle indifférence"],
+      ["O", "Organic sequelae possible", "Physical complications may follow"],
+      ["N", "Not culturally sanctioned", "Not a sanctioned behavior or experience (an older criterion)"]
+    ],
+    caveat: "DSM-5-TR diagnoses FND on **positive clinical findings incompatible** with neurological or medical disease, not on organic causes being unproven; a **stressor is not required** (it is a specifier), feigning need **not** be judged, and **la belle indifférence** is nonspecific. The two **O** lines were read from a poor scan of the original letter, so their wording is uncertain.",
+    source: "Wiseman 1993, Br J Psychiatry 162:272; listed in Kadiyala 2020, General Psychiatry 33:e100109"
   }
 ]);

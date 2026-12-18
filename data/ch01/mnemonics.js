@@ -259,5 +259,51 @@ SP.add("ch01", "mnemonics", [
     ],
     caveat: "Same rules as inattention: **six** (**five** from age 17) for **6 months**, several **before 12**, in **two or more settings**, with interference. The presentation (combined, inattentive, hyperactive/impulsive) depends on which lists are met.",
     source: "Kadiyala 2020 (modified from Stubbe 2007), General Psychiatry 33:e100109 (CC BY-NC 4.0)"
+  },
+  {
+    id: "m1-21", short: "Nine inattention symptoms: 6 (5 from age 17) for 6 months", name: "CALL FOR FrEd", dx: "adhd", sec: "s1-adhd-criteria",
+    "for": "ADHD: the nine inattention symptoms (Criterion A1)",
+    letters: [
+      ["C", "Careless mistakes", "Overlooks or misses details in schoolwork, work or other activities"],
+      ["A", "Attention difficulty", "Trouble sustaining attention in tasks or play"],
+      ["L", "Listening problems", "Seems not to listen when spoken to directly"],
+      ["L", "Loses things", "Things needed for tasks: keys, books, phone, tools"],
+      ["F", "Fails to finish", "Does not follow through on instructions, schoolwork or duties"],
+      ["O", "Organization lacking", "Trouble organizing tasks and activities"],
+      ["R", "Reluctant", "Avoids or dislikes tasks that need sustained mental effort"],
+      ["Fr", "Forgetful", "In daily activities"],
+      ["Ed", "Easily distracted", "By outside stimuli (or unrelated thoughts in adults)"]
+    ],
+    caveat: "All **nine** inattention items are here. Still need **six** (**five** from age 17) for **6 months**, several **before age 12**, in **two or more settings**, with clear interference and not better explained by another disorder.",
+    source: "As reproduced by PsychDB; attributed to Stubbe 2007 in Kadiyala 2020, General Psychiatry 33:e100109 (original not seen)"
+  },
+  {
+    id: "m1-22", short: "Nine hyperactive-impulsive symptoms: 6 (5 from age 17) for 6 months", name: "RUNS FASTT", dx: "adhd", sec: "s1-adhd-criteria",
+    "for": "ADHD: the nine hyperactivity-impulsivity symptoms (Criterion A2)",
+    letters: [
+      ["R", "Runs (restless)", "Runs or climbs where it is inappropriate; in adolescents and adults, feeling restless"],
+      ["U", "Unable to wait turn", ""],
+      ["N", "Not able to play quietly", "Or do leisure activities quietly"],
+      ["S", "“On the go”", "Acts as if driven by a motor"],
+      ["F", "Fidgets", "Taps, squirms in the seat"],
+      ["A", "Answers blurted out", "Before the question is finished"],
+      ["S", "Stays seated with difficulty", "Leaves the seat when expected to stay"],
+      ["T", "Talks excessively", ""],
+      ["T", "Tends to interrupt", "Interrupts or intrudes on others’ conversations or activities"]
+    ],
+    caveat: "All **nine** hyperactive-impulsive items are here; the first S (“on the go”) has no S-word in the version seen. Same rules as inattention: **six** (**five** from age 17) for **6 months**, several **before 12**, in **two or more settings**, with interference.",
+    source: "As reproduced by PsychDB; attributed to Stubbe 2007 in Kadiyala 2020, General Psychiatry 33:e100109 (original not seen)"
+  },
+  {
+    id: "m1-23", short: "Four domains, not the 18 items; 6 of 9 (5 from 17) in either list", name: "MOAT", dx: "adhd", sec: "s1-adhd-criteria",
+    "for": "ADHD: the broad symptom domains (“you’ll need a MOAT around the classroom”)",
+    letters: [
+      ["M", "Movement excess", "Hyperactivity: fidgeting, leaving the seat, running or climbing, on the go"],
+      ["O", "Organisational problems", "Inattention: disorganized, loses things, forgetful, does not finish"],
+      ["A", "Attention problems", "Inattention: hard to sustain attention, distracted, careless mistakes"],
+      ["T", "Talking impulsively", "Impulsivity: talks excessively, blurts out answers, interrupts"]
+    ],
+    caveat: "MOAT names **domains**, not the **18** criterion items, and has no letter for **waiting one’s turn**. The rule is **six of nine** (**five** from age 17) in the inattention list, the hyperactive-impulsive list, or both, for **6 months**, several **before 12**, in **two or more settings**.",
+    source: "Carlat 2005, via Kadiyala 2020, General Psychiatry 33:e100109 (CC BY-NC 4.0)"
   }
 ]);

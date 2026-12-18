@@ -124,5 +124,39 @@ SP.add("ch02", "mnemonics", [
     ],
     caveat: "**Three or more** of the 12 are needed, and there is **no duration** requirement. Code the associated mental disorder **first**, then **F06.1**; the same 12 signs define catatonic disorder due to another medical condition.",
     source: "Kadiyala 2020, General Psychiatry 33:e100109 (CC BY-NC 4.0)"
+  },
+  {
+    id: "m2-10", short: "Bedside screen: 2 or more findings prompt a full exam; DSM needs 3 of 12", name: "A SLIME-posture", dx: "catatonic-due-to-amc", sec: "s2-catatonia",
+    "for": "Screening for catatonia in medically ill patients",
+    letters: [
+      ["A", "Acute onset", "Within days; two or more of the findings below prompt a focused catatonia exam"],
+      ["S", "Speech disordered", "Poverty of speech, whispering or mutism"],
+      ["L", "Latency of response", "Longer than about 5 seconds"],
+      ["I", "Interaction reduced", "Stupor; little relating for over a minute"],
+      ["M", "Muscle tone increased", "Waxy flexibility, rigidity or clonus"],
+      ["E", "Eyes", "Staring or not tracking for over a minute"],
+      ["Posture", "Posture unusual", "Including grimacing, held for over a minute"]
+    ],
+    caveat: "A proposed, **unvalidated screen**, not the DSM criteria: it flags who needs a full exam. DSM-5-TR needs **3 or more of the 12** signs with no duration rule; **latency**, **staring**, **acute onset**, **rigidity** and **clonus** are not among the 12, and negativism, mannerism, stereotypy and the echo signs have no letter.",
+    source: "As reproduced by the ACLP catatonia monograph; attributed to Denysenko et al. 2018 (Ann Clin Psychiatry 30:140–55) in Kadiyala 2020, General Psychiatry 33:e100109 (original not seen)"
+  },
+  {
+    id: "m2-11", short: "Catatonic signs; DSM needs 3 or more of 12", name: "WIRED ’N MIRED", dx: "catatonia-associated", sec: "s2-catatonia",
+    "for": "Catatonia: the excited (wired) and slowed (mired) signs",
+    letters: [
+      ["W", "Waxy flexibility", "Or catalepsy: a posture held after the examiner places it"],
+      ["I", "Immobility", "Stupor: no psychomotor activity, no active relating"],
+      ["R", "Refusal to eat or drink", ""],
+      ["E", "Excitement", "Agitation not influenced by external stimuli"],
+      ["D", "Deadpan staring", ""],
+      ["N", "Negativism", "Opposing or not responding to instructions"],
+      ["M", "Mutism", ""],
+      ["I", "Impulsivity", ""],
+      ["R", "Rigidity", ""],
+      ["E", "Echolalia", "Or echopraxia: mimicking speech or movements"],
+      ["D", "Direct observation", "The signs are seen on examination"]
+    ],
+    caveat: "Letters as reproduced in a teaching slide deck (Carroll 2005 original not seen); **D – Direct observation** and the middle **N** look doubtful. DSM-5-TR needs **3 or more of 12** signs: **refusal to eat**, **staring**, **impulsivity** and **rigidity** are not among them, and **posturing**, **mannerism**, **stereotypy** and **grimacing** have no letter.",
+    source: "As reproduced by UW PACC catatonia slides (2023); attributed to Carroll et al. 2005 in Kadiyala 2020, General Psychiatry 33:e100109 (original not seen)"
   }
 ]);

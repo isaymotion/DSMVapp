@@ -158,5 +158,18 @@ SP.add("ch17", "mnemonics", [
     ],
     caveat: "The decline needs **both** a **concern** (person, informant or clinician) **and substantial objective impairment**, ideally on standardized testing. A **modest** decline with independence preserved is **mild NCD**. Specify **etiology**, **behavioral disturbance** and severity (**mild, moderate, severe**).",
     source: "Kadiyala 2020, General Psychiatry 33:e100109 (CC BY-NC 4.0)"
+  },
+  {
+    id: "m17-15", short: "A medical cause + Fluctuating, Recent onset, Attention, Thinking", name: "Medical FRAT", dx: "delirium", sec: "s17-delirium-criteria",
+    "for": "Delirium: the core criteria",
+    letters: [
+      ["Medical", "Medical cause", "Evidence that a medical condition, substance, medication or toxin causes it"],
+      ["F", "Fluctuating course", "Severity varies during the day"],
+      ["R", "Recent onset", "Develops over hours to a few days, a change from baseline"],
+      ["A", "Attention impaired", "Trouble directing, focusing, sustaining and shifting attention"],
+      ["T", "Thinking disturbance", "An added cognitive deficit: memory, orientation, language, visuospatial ability or perception"]
+    ],
+    caveat: "A DSM-IV-era list. DSM-5-TR pairs attention with reduced **awareness** (A), and the cause criterion (E) covers **substances, medication, toxins and multiple causes**, not only medical illness. No letter for **D**: not better explained by another **neurocognitive disorder** and not in **coma** or severely reduced arousal.",
+    source: "As reproduced by the SESLHD psychiatric mnemonics summary; attributed to Carlat 2005 in Kadiyala 2020, General Psychiatry 33:e100109 (original not seen)"
   }
 ]);

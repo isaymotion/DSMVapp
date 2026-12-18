@@ -165,5 +165,128 @@ SP.add("ch04", "mnemonics", [
     ],
     caveat: "At least **one** from SAIL and **one more** from Over CASPIAn to total **five**, in **most cycles of the past year**. The “2 months” means **two cycles of prospective daily ratings**; record **provisional** until they are done, and hormones count as a substance cause.",
     source: "Kadiyala 2020, General Psychiatry 33:e100109 (CC BY-NC 4.0)"
+  },
+  {
+    id: "m4-13", short: "+ depressed mood; 5 of 9 for 2 weeks, including mood or interest", name: "C GASP DIE", dx: "mdd", sec: "s4-mdd-criteria",
+    "for": "Major depressive episode: eight of the nine Criterion A symptoms, without SIGECAPS’s two S’s",
+    letters: [
+      ["C", "Concentration decreased", "Or indecisiveness"],
+      ["G", "Guilt", "Or worthlessness; not merely guilt about being ill"],
+      ["A", "Appetite", "Or weight change"],
+      ["S", "Sleep disturbance", "Insomnia or hypersomnia nearly every day"],
+      ["P", "Psychomotor agitation or retardation", "Observable by others"],
+      ["D", "Death or suicide", "Recurrent thoughts of death or suicidal ideation, or an attempt or specific plan"],
+      ["I", "Interests decreased", "Loss of interest or pleasure: a core symptom"],
+      ["E", "Energy decreased", "Fatigue nearly every day"]
+    ],
+    caveat: "Like SIGECAPS it leaves out **depressed mood** itself. Criterion A needs **5 of the 9** for **2 weeks**, and one must be **depressed mood or loss of interest**.",
+    source: "Abraham & Shirley 2006, Am J Psychiatry 163:329–30; listed in Kadiyala 2020, General Psychiatry 33:e100109"
+  },
+  {
+    id: "m4-14", short: "ICD-10: 3 core (D, E, P) + 7 others; DSM needs 5 of 9", name: "DEPRESSION", dx: "mdd", sec: "s4-mdd-criteria",
+    "for": "Depressive episode as ICD-10 lists it, set against the DSM major depressive episode",
+    letters: [
+      ["D", "Depressed mood", "Core"],
+      ["E", "Energy loss", "Or fatigue; core in ICD-10"],
+      ["P", "Pleasure lost", "Core"],
+      ["R", "Retardation or agitation", "Psychomotor change"],
+      ["E", "Eating", "Appetite or weight change"],
+      ["S", "Sleep change", ""],
+      ["S", "Suicidal thoughts", "Recurrent thoughts of death or suicidal ideation, or an attempt or specific plan"],
+      ["I", "“I’m a failure”", "Loss of confidence or self-esteem"],
+      ["O", "“Only me to blame”", "Guilt"],
+      ["N", "No concentration", "Or indecisiveness"]
+    ],
+    caveat: "Built on **ICD-10**, which has **three** core symptoms including **loss of energy**. DSM-5-TR has **two** (depressed mood, loss of interest), counts fatigue as an ordinary item, and has no separate **self-confidence** item (worthlessness and guilt are one item); it needs **5 of 9** for **2 weeks**.",
+    source: "Blenkiron 2006, BMJ 332:551; listed in Kadiyala 2020, General Psychiatry 33:e100109"
+  },
+  {
+    id: "m4-15", short: "All nine symptoms: 5 for 2 weeks, including mood or interest", name: "DIGSPACES", dx: "mdd", sec: "s4-mdd-criteria",
+    "for": "Major depressive episode: all nine Criterion A symptoms",
+    letters: [
+      ["D", "Depressed mood", "Most of the day, nearly every day; a core symptom"],
+      ["I", "Interest loss", "Or loss of pleasure: a core symptom"],
+      ["G", "Guilt", "Or worthlessness"],
+      ["S", "Sleep disturbance", "Insomnia or hypersomnia"],
+      ["P", "Psychomotor change", "Agitation or retardation, observable by others"],
+      ["A", "Appetite change", "Or weight change"],
+      ["C", "Concentration loss", "Or indecisiveness"],
+      ["E", "Energy loss", "Fatigue"],
+      ["S", "Suicidal thoughts", "Recurrent thoughts of death or suicidal ideation, or an attempt or specific plan"]
+    ],
+    caveat: "All **nine** items are here, including depressed mood. Need **5** for **2 weeks**, one being **D or I**, with distress or impairment, no substance or medical cause, and **never** a manic or hypomanic episode. Letters seen only in a student flashcard deck; Price’s own version may differ.",
+    source: "As reproduced by Brainscape (student flashcards); attributed to Price 2007 (Perm J 11:35–42) in Kadiyala 2020, General Psychiatry 33:e100109 (original not seen)"
+  },
+  {
+    id: "m4-16", short: "All nine symptoms: 5 for 2 weeks, including mood or interest", name: "DEAD SWAMP", dx: "mdd", sec: "s4-mdd-criteria",
+    "for": "Major depressive episode: all nine Criterion A symptoms",
+    letters: [
+      ["D", "Depressed mood", "Most of the day; a core symptom"],
+      ["E", "Energy loss", "Or fatigue"],
+      ["A", "Anhedonia", "Loss of interest or pleasure: a core symptom"],
+      ["D", "Death", "Recurrent thoughts of death or suicidal ideation, or an attempt or specific plan"],
+      ["S", "Sleep disturbance", "Insomnia or hypersomnia"],
+      ["W", "Worthlessness", "Or excessive guilt"],
+      ["A", "Appetite", "Or weight change"],
+      ["M", "Mentation", "Poor concentration or indecisiveness"],
+      ["P", "Psychomotor agitation or retardation", "Observable by others"]
+    ],
+    caveat: "All **nine** items are here. Need **5** for **2 weeks**, one being **depressed mood or anhedonia**, with distress or impairment and **never** mania or hypomania. Some copies read the first D as a history of depression, which is **not** a criterion.",
+    source: "As reproduced by Knowmedge; attributed to Theodore 2015 in Kadiyala 2020, General Psychiatry 33:e100109 (original not seen)"
+  },
+  {
+    id: "m4-17", short: "“Two weeks of A SAD FACE”: 5 of 9 for 2 weeks", name: "A SAD FACE", dx: "mdd", sec: "s4-mdd-criteria",
+    "for": "Major depressive episode: the nine symptoms and the 2-week duration",
+    letters: [
+      ["A", "Appetite", "Or weight change"],
+      ["S", "Sleep", "Insomnia or hypersomnia"],
+      ["A", "Anhedonia", "Loss of interest or pleasure: a core symptom"],
+      ["D", "Depressed mood", "A core symptom"],
+      ["F", "Fatigue", "Or loss of energy"],
+      ["A", "Agitation", "DSM counts agitation or retardation"],
+      ["C", "Concentration", "Poor, or indecisiveness"],
+      ["E", "Esteem", "Worthlessness or excessive guilt"],
+      ["S", "Suicidal", "Recurrent thoughts of death or suicidal ideation, or an attempt or specific plan"]
+    ],
+    caveat: "The version seen adds a final **S** (suicidal) to the name’s eight letters; Goldman’s own wording was not seen. Need **5 of 9** for **2 weeks**, one being **depressed mood or anhedonia**; A means psychomotor **agitation or retardation**, and E means **worthlessness or excessive guilt**, not just low esteem.",
+    source: "As reproduced by Boston University Family Medicine (Intro to Clinical Medicine module); attributed to Goldman 1984 in Kadiyala 2020, General Psychiatry 33:e100109 (original not seen)"
+  },
+  {
+    id: "m4-18", short: "Mood reactivity + 2 of 4; not with melancholic features or catatonia", name: "RAILS", dx: "mdd", sec: "s4-spec-melancholic-atypical",
+    "for": "With atypical features",
+    letters: [
+      ["R", "Reactivity of mood", "Required: mood brightens with actual or potential good news"],
+      ["A", "Appetite increase", "Or significant weight gain"],
+      ["I", "Interpersonal rejection sensitivity", "Long-standing, not only when depressed, and impairing"],
+      ["L", "Leaden paralysis", "Heavy, leaden feeling in the arms or legs"],
+      ["S", "Sleep increase", "Hypersomnia"]
+    ],
+    caveat: "The letters do not show the rule: **mood reactivity is required**, plus **2 of the other 4**. The specifier cannot be used if **melancholic features** or **catatonia** apply to the same episode.",
+    source: "As reproduced by PsychDB; attributed to Puri 2014 in Kadiyala 2020, General Psychiatry 33:e100109 (original not seen)"
+  },
+  {
+    id: "m4-19", short: "Depressed mood + 2 of 6 for 2 years; never well >2 months", name: "ACHEWS", dx: "pdd", sec: "s4-pdd-criteria",
+    "for": "Persistent depressive disorder: the six Criterion B symptoms",
+    letters: [
+      ["A", "Appetite", "Poor appetite or overeating"],
+      ["C", "Concentration", "Poor, or difficulty making decisions"],
+      ["H", "Hopelessness", ""],
+      ["E", "Energy deficit", "Low energy or fatigue"],
+      ["W", "Worthlessness", "Stands for low self-esteem"],
+      ["S", "Sleep disorder", "Insomnia or hypersomnia"]
+    ],
+    caveat: "Depressed mood for **2 years** (1 in youth) is the core, plus **2 of the 6**, never symptom-free for more than **2 months**. W is the DSM item **low self-esteem**; guilt, anhedonia and suicidality are **not** on the PDD list.",
+    source: "As reproduced by the SESLHD psychiatric mnemonics summary; attributed to Carlat 2005 in Kadiyala 2020, General Psychiatry 33:e100109 (original not seen)"
+  },
+  {
+    id: "m4-20", short: "2 years, 2 of 6 symptoms, never well for more than 2 months", name: "Rule of twos", dx: "pdd", sec: "s4-pdd-criteria",
+    "for": "Persistent depressive disorder: the three time and count rules",
+    letters: [
+      ["2", "years", "Depressed mood most of the day, more days than not; 1 year in children and adolescents (mood may be irritable)"],
+      ["2", "of 6 symptoms", "Appetite, sleep, energy, self-esteem, concentration or decisions, hopelessness"],
+      ["2", "months", "Never without symptoms for more than 2 months at a time"]
+    ],
+    caveat: "The rule’s “neurovegetative” label is loose: **self-esteem** and **hopelessness** are not neurovegetative. It also leaves out that there must **never** have been mania, hypomania or cyclothymic disorder, and that full MDD criteria may be present throughout (then MDD is diagnosed too).",
+    source: "Byatt 2011, via Kadiyala 2020, General Psychiatry 33:e100109 (CC BY-NC 4.0)"
   }
 ]);

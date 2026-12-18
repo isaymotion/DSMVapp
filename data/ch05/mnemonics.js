@@ -197,5 +197,118 @@ SP.add("ch05", "mnemonics", [
     ],
     caveat: "WATCHER leaves out **Criterion C**: **3 of 6** associated symptoms (restlessness, fatigue, poor concentration, irritability, muscle tension, sleep disturbance), **only 1** in children; see C-FIRST.",
     source: "Kadiyala 2020 (modified from Berber 2000), General Psychiatry 33:e100109 (CC BY-NC 4.0)"
+  },
+  {
+    id: "m5-15", short: "+ hard-to-control worry ≥6 months; 3 of 6 (1 in children)", name: "Worry WARTS", dx: "gad", sec: "s5-gad-criteria",
+    "for": "Generalized anxiety disorder: the worry plus the associated symptoms",
+    letters: [
+      ["W", "Wound up", "Keyed up, tense"],
+      ["W", "Worn-out", "Easily fatigued"],
+      ["A", "Absentminded", "Poor concentration, mind going blank"],
+      ["R", "Restless", "Restlessness or feeling on edge"],
+      ["T", "Touchy", "Irritability"],
+      ["S", "Sleepless", "Trouble falling or staying asleep, or restless, unsatisfying sleep"]
+    ],
+    caveat: "Six letters for the six Criterion C symptoms, but **Wound up** and **Restless** both sit near the restlessness item, so **muscle tension** is only implied. The letters also leave out the core: excessive worry, **more days than not** for **at least 6 months**, **difficult to control**, with **3 of 6** symptoms in adults (**1** in children) and the exclusions.",
+    source: "Coupland 2002, Can J Psychiatry 47:197, as reproduced in Caplan & Stern 2008, Current Psychiatry 7(10):27–33; listed in Kadiyala 2020, General Psychiatry 33:e100109"
+  },
+  {
+    id: "m5-16", short: "+ ≥6 months, hard to control; 3 of 6 (1 in children)", name: "WATCHERS", dx: "gad", sec: "s5-gad-criteria",
+    "for": "Generalized anxiety disorder: worry, anxiety and the six associated symptoms",
+    letters: [
+      ["W", "Worry", "Excessive, about a number of events or activities"],
+      ["A", "Anxiety", "Apprehensive expectation alongside the worry"],
+      ["T", "Tension in muscles", "Muscle tension"],
+      ["C", "Concentration difficulty", "Or mind going blank"],
+      ["H", "Hyperarousal", "Or irritability"],
+      ["E", "Energy loss", "Easily fatigued"],
+      ["R", "Restlessness", "Or feeling keyed up or on edge"],
+      ["S", "Sleep disturbance", "Trouble falling or staying asleep, or restless, unsatisfying sleep"]
+    ],
+    caveat: "All six Criterion C symptoms are here (H stands for **irritability**), but not the **duration** (at least **6 months**, more days than not), the **difficulty controlling** the worry, the count (**3 of 6**, **1** in children), distress or impairment, or the exclusions. The app’s **WATCHER** (m5-14) is Kadiyala’s criteria-level rework of this mnemonic.",
+    source: "Berber 2000, J Clin Psychiatry 61:447, as reproduced in Caplan & Stern 2008, Current Psychiatry 7(10):27–33; listed in Kadiyala 2020, General Psychiatry 33:e100109"
+  },
+  {
+    id: "m5-17", short: "“Does Mr Fisc worry excessively?” 3 of 6 (1 in children)", name: "MR FISC", dx: "gad", sec: "s5-gad-criteria",
+    "for": "Generalized anxiety disorder: the six Criterion C symptoms",
+    letters: [
+      ["M", "Muscle tension", ""],
+      ["R", "Restlessness", "Or feeling keyed up or on edge"],
+      ["F", "Fatigue", "Easily fatigued"],
+      ["I", "Irritability", ""],
+      ["S", "Sleep difficulty", "Trouble falling or staying asleep, or restless, unsatisfying sleep"],
+      ["C", "Concentration difficulty", "Or mind going blank"]
+    ],
+    caveat: "A DSM-IV-era aid whose six letters still match the six DSM-5-TR associated symptoms. The worry itself sits only in the cue sentence; remember it must be excessive, **hard to control**, present **more days than not** for **at least 6 months**, with **3 of 6** symptoms in adults (**1** in children).",
+    source: "Bohn 2000, Am J Psychiatry 157:837; listed in Kadiyala 2020, General Psychiatry 33:e100109"
+  },
+  {
+    id: "m5-18", short: "3 of 6 (1 in children), with ≥6 months of worry", name: "Macbeth Frets Constantly Regarding Illicit Sins", dx: "gad", sec: "s5-gad-criteria",
+    "for": "Generalized anxiety disorder: the six Criterion C symptoms",
+    letters: [
+      ["M", "Muscle tension", ""],
+      ["F", "Fatigue", "Easily fatigued"],
+      ["C", "Concentration difficulty", "Or mind going blank"],
+      ["R", "Restlessness", "Or feeling keyed up or on edge"],
+      ["I", "Irritability", ""],
+      ["S", "Sleep disturbance", "Trouble falling or staying asleep, or restless, unsatisfying sleep"]
+    ],
+    caveat: "The six initials match the six DSM-5-TR associated symptoms; “Frets” stands in for the worry, which must be excessive, **hard to control** and present **more days than not** for **at least 6 months**. Adults need **3 of 6**, children **1**, plus distress or impairment and the exclusions.",
+    source: "As reproduced by The Carlat Report (“The psychiatric review of symptoms”); attributed to Carlat 2005 in Kadiyala 2020, General Psychiatry 33:e100109 (original not seen)"
+  },
+  {
+    id: "m5-19", short: "3 of 6 (1 in children), with ≥6 months of worry", name: "BE SKIM", dx: "gad", sec: "s5-gad-criteria",
+    "for": "Generalized anxiety disorder: the six Criterion C symptoms",
+    letters: [
+      ["B", "Blank mind", "Difficulty concentrating"],
+      ["E", "Easily fatigued", ""],
+      ["S", "Sleep disturbance", "Trouble falling or staying asleep, or restless, unsatisfying sleep"],
+      ["K", "Keyed up", "Restless or on edge"],
+      ["I", "Irritability", ""],
+      ["M", "Muscle tension", ""]
+    ],
+    caveat: "All six Criterion C symptoms, but none of the rest: excessive worry about **a number of** things, **more days than not** for **at least 6 months**, **difficult to control**, with **3 of 6** in adults (**1** in children), distress or impairment, and the exclusions.",
+    source: "As reproduced by PsychDB; attributed to Arnold & Dash 2013 in Kadiyala 2020, General Psychiatry 33:e100109 (original not seen)"
+  },
+  {
+    id: "m5-20", short: "3 of 8; ≥4 weeks under 18, typically ≥6 months in adults", name: "PUSH or NAGS", dx: "separation-anxiety", sec: "s5-sad-criteria",
+    "for": "Separation anxiety disorder: the eight Criterion A symptoms",
+    letters: [
+      ["P", "Physical symptoms", "Headaches, stomachaches, nausea when separation happens or looms (A8)"],
+      ["U", "Untoward event", "Worry that something (getting lost, kidnapped, ill) will separate them (A3)"],
+      ["S", "Sleep", "Reluctance to sleep away from home or without an attachment figure nearby (A6)"],
+      ["H", "Harm to attachment figures", "Worry about losing them or harm coming to them (A2)"],
+      ["N", "Nightmares", "Repeated dreams on the theme of separation (A7)"],
+      ["A", "Alone", "Fear of being alone, at home or elsewhere, without attachment figures (A5)"],
+      ["G", "Going out", "Reluctance to go to school, work or elsewhere for fear of separation (A4)"],
+      ["S", "Separation distress", "Excessive, when it happens or is anticipated (A1)"]
+    ],
+    caveat: "The eight letters cover Criterion A (**3 of 8**). DSM-IV also required onset **before 18**; DSM-5-TR allows adult onset, with **at least 4 weeks** under 18 and **typically 6 months** in adults, plus distress or impairment and the exclusions in D (autism, psychosis, agoraphobia, GAD, illness anxiety disorder).",
+    source: "As reproduced by Knowmedge; attributed to Stubbe 2007 in Kadiyala 2020, General Psychiatry 33:e100109 (original not seen)"
+  },
+  {
+    id: "m5-21", short: "3 + 5 + 5 = 13; 4 needed", name: "355", dx: "panic-attack", sec: "s5-panic-attack",
+    "for": "Panic attack: the 13 symptoms in three clusters",
+    letters: [
+      ["3", "Heart cluster", "Palpitations or pounding heart; chest pain or discomfort; nausea or abdominal distress"],
+      ["5", "Breathlessness cluster", "Shortness of breath or smothering; choking; dizziness or light-headedness; paresthesias; chills or heat sensations"],
+      ["5", "Fear cluster", "Fear of dying; fear of losing control or “going crazy”; trembling or shaking; sweating; derealization or depersonalization"]
+    ],
+    caveat: "The clusters are a memory device, not DSM groupings; the count still runs over all **13** symptoms, and an attack needs **4 or more**, with an abrupt surge that **peaks within minutes**. Culture-specific symptoms (tinnitus, neck soreness, headache, uncontrollable screaming or crying) **do not count** toward the four.",
+    source: "As reproduced by the SESLHD psychiatric mnemonics summary; attributed to Carlat 2005 in Kadiyala 2020, General Psychiatry 33:e100109 (original not seen)"
+  },
+  {
+    id: "m5-22", short: "4 of 13, peaking within minutes", name: "PANICS", dx: "panic-attack", sec: "s5-panic-attack",
+    "for": "Panic attack: the 13 symptoms",
+    letters: [
+      ["P", "Palpitations, Paresthesias", "Pounding or racing heart; numbness or tingling"],
+      ["A", "Abdominal distress", ""],
+      ["N", "Nausea", ""],
+      ["I", "Intense fear of dying or losing control; lightheaded", "The two fears (dying; losing control or “going crazy”), plus dizziness or faintness"],
+      ["C", "Chest pain, Chills, Choking, disConnectedness", "Chills or heat sensations; derealization or depersonalization"],
+      ["S", "Sweating, Shaking, Shortness of breath", "Shaking = trembling; shortness of breath or smothering"]
+    ],
+    caveat: "Versions differ between sites (a First Aid–style deck has **D-PANICS**); this is the Knowmedge form. **A** and **N** are **one** DSM item (nausea or abdominal distress), so the letters still cover the 13 symptoms, of which **4** are needed, peaking **within minutes**. Panic disorder further needs **recurrent unexpected** attacks and **≥1 month** of worry or behavior change.",
+    source: "As reproduced by Knowmedge; attributed to First Aid for the USMLE Step 1 2015 (Le & Bhushan) in Kadiyala 2020, General Psychiatry 33:e100109 (original not seen)"
   }
 ]);
