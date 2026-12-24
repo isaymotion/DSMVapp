@@ -1775,7 +1775,7 @@
       while ((m = re.exec(text))) {
         var start = m.index + m[1].length, word = m[2];
         var e = glossLookup(word);
-        if (!e || seen[e.slug]) continue;
+        if (!e || seen[e.slug] || /^(did|odd)$/i.test(word) && word !== word.toUpperCase()) continue;   // plain "did" and "odd" are not DID or ODD
         seen[e.slug] = 1;
         frag = frag || document.createDocumentFragment();
         frag.appendChild(document.createTextNode(text.slice(last, start)));
@@ -2230,7 +2230,7 @@
           chs.map(function (ch) { return '<button type="button" class="filter" data-ch="' + ch.id + '" title="' + esc(ch.title) + '">Ch ' + ch.number + '</button>'; }).join('') + '</div></section>' +
         '<section class="tb__sec"><h2 class="tb__h">What to include</h2><div class="tb-rows">' + TEACH_TYPES.map(function (t) {
           return '<div class="tb-row c-' + t.css + '"><div class="tb-row__txt"><span class="tb-row__name">' + esc(t.label) + '</span><span class="tb-row__avail" id="tb-av-' + t.k + '"></span></div>' + seg('n-' + t.k, TEACH_COUNTS, prefs.counts[t.k] || 0) +
-            (t.k === 'drug' ? '<label class="select tb-row__fam" id="tb-fam-wrap"><span>Drug type</span><select id="tb-fam"><option value="all">All types</option>' + famOpts.map(function (f) { return '<option value="' + f.id + '"' + (prefs.fam === f.id ? ' selected' : '') + '>' + esc(f.label) + '</option>'; }).join('') + '</select></label>' : '') + '</div>';
+            (t.k === 'drug' ? '<label class="select tb-row__fam" id="tb-fam-wrap"' + (famOpts.length ? '' : ' style="display:none"') + '><span>Drug type</span><select id="tb-fam"><option value="all">All types</option>' + famOpts.map(function (f) { return '<option value="' + f.id + '"' + (prefs.fam === f.id ? ' selected' : '') + '>' + esc(f.label) + '</option>'; }).join('') + '</select></label>' : '') + '</div>';
         }).join('') + '</div><p class="muted tb__note" id="tb-hint"></p></section>' +
         '<section class="tb__sec tb__two"><div><h2 class="tb__h">Order</h2>' + seg('order', [['order', 'Chapter order'], ['shuffle', 'Shuffled'], ['mix', 'Mixed together']], prefs.order) + '</div>' +
           '<div><h2 class="tb__h">Countdown per slide</h2>' + seg('timer', TEACH_TIMERS, prefs.timer) + '</div>' +

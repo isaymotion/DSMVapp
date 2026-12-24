@@ -51,11 +51,12 @@
     if (s.non || (psy && Object.keys(psy.P.adhr || {}).some(function (k) { return psy.P.adhr[k]; }))) t.nonadherence = 1;
     if (s.viol || (psy && (psy.P.vRisk === 'Moderate' || psy.P.vRisk === 'High'))) t.violence = 1;
     (c.subSel || []).forEach(function (id) { var e = SP.caseSubEval(id); if (e.sev || e.lines.length) t[id] = 1; });
+    if (t.schizo || (psy && psy.nA)) t.psychosis = 1;
     if (hasText(/olanzapine/i)) t.olanzapine = 1;
     if (hasText(/clozapine/i)) t.clozapine = 1;
     return t;
   }
-  function pick(list) { var t = tags(); return list.filter(function (x) { return x.when.some(function (w) { return t[w]; }); }); }
+  function pick(list) { var t = tags(); return list.filter(function (x) { return (!x.need || t[x.need]) && x.when.some(function (w) { return t[w]; }); }); }
   SP.caseTags = tags;
 
   function dxLines() {
@@ -183,7 +184,7 @@
         '<div class="as-row">' + txt('pres.institution', 'Institution (handout header, optional)', 'Hospital and training program') + '</div>' +
         '<div class="as-row">' + txt('pres.presenter', 'Prepared by', 'Your name, MD') + txt('pres.supervisor', 'Supervising consultant', 'Dr. …') + txt('pres.supResident', 'Supervising resident', 'Dr. …') + txt('pres.date', 'Date of presentation', 'October 26, 2026') + '</div>' +
         area('pres.objectives', 'Objectives (one per line)', 'To present a case of …\nTo discuss …\nTo review the evidence for …', 3) +
-        '<div class="as-row">' + txt('pres.alias', 'Alias or initials', 'Mr. A') + txt('pres.age', 'Age', '29') + txt('pres.sex', 'Sex', 'man') + txt('pres.reason', 'Reason for this admission', 'hearing voices and not sleeping for two weeks') + '</div>' +
+        '<div class="as-row">' + txt('pres.alias', 'Alias (never a name or initials)', 'Mr. A') + txt('pres.age', 'Age', '29') + txt('pres.sex', 'Sex', 'man') + txt('pres.reason', 'Reason for this admission', 'hearing voices and not sleeping for two weeks') + '</div>' +
         area('pres.oneliner', 'One-liner (identifying data summary)', '', 2) + '<p>' + sbtn('oneliner', 'Draft the one-liner') + '</p>') +
       sect('cp-hosp', 'Hospitalization history',
         '<p class="muted">One row per admission. Date as YYYY-MM. This becomes a table in Past Psychiatric History, and the summary line is ready to quote.</p>' +

@@ -9,6 +9,17 @@
    and "Latest version <Month YYYY>" in the footer (index.html), data/app-meta.js and README.md. */
 window.APP_CHANGELOG = [
   {
+    version: '62.5.1',
+    date: '2026-12-25',
+    title: 'Safer wording and fewer wrong hints in the case tools',
+    items: [
+      { type: 'correction', text: 'Rating scales no longer show a result such as “minimal withdrawal” before every item is answered.', href: '#/assess', link: 'Open Case tools' },
+      { type: 'correction', text: 'In the case presentation builder, a case with substance use but no psychosis no longer gets discussion points, questions and references about psychosis.' },
+      { type: 'correction', text: 'The case tools now ask for an alias only, not initials.' },
+      { type: 'correction', text: 'The everyday words “did” and “odd” no longer open the definitions of dissociative identity disorder and oppositional defiant disorder. An empty “Drug type” menu was removed from Teaching mode.' }
+    ]
+  },
+  {
     version: '62.5.0',
     date: '2026-12-25',
     title: 'Isabella now reads every chapter',

@@ -54,7 +54,7 @@
   function head(title, sub, crumb) {
     return '<header class="page__head lib-head"><p class="crumb"><a href="#/assess">Case tools</a>' + (crumb ? ' / ' + crumb : '') + '</p><div class="lib-head__row"><h1>' + title + '</h1></div>' + (sub ? '<p>' + sub + '</p>' : '') + '</header>';
   }
-  function privacy() { return '<p class="as-privacy">Saved only on this device. Use initials or an alias, never names or record numbers. <a href="#/assess">Clear the case</a> when you are done.</p>'; }
+  function privacy() { return '<p class="as-privacy">Saved only on this device. Use an alias, never a name, initials or a record number. <a href="#/assess">Clear the case</a> when you are done.</p>'; }
   function copyBtn(id, label) { return '<button class="btn btn--small" type="button" data-copy="' + id + '">' + (label || 'Copy') + '</button>'; }
   function bindCopy(root) {
     root.querySelectorAll('[data-copy]').forEach(function (b) {
@@ -269,14 +269,14 @@
   function scaleScore(s) {
     var a = (C.scales[s.id] || {}).ans || {};
     var n = 0, total = 0; s.items.forEach(function (it, i) { if (a[i] != null && a[i] !== '') { n++; total += Number(a[i]); } });
-    var band = null; (s.bands || []).forEach(function (b) { if (total >= b[0] && total <= b[1]) band = b; });
+    var band = null; if (n === s.items.length) (s.bands || []).forEach(function (b) { if (total >= b[0] && total <= b[1]) band = b; });   // no meaning until every item is answered
     var sub = null; if (s.sub) { sub = 0; s.sub.items.forEach(function (i) { sub += Number(a[i] || 0); }); }
     return { n: n, total: total, band: band, sub: sub, ans: a };
   }
   function scaleSummary(s, short) {
     var r = scaleScore(s); if (!r.n) return '';
     if (s.noTotal) return short ? ' · rated' : ' <strong>Rated.</strong>';
-    return short ? ' · ' + r.total : ' <strong>Score ' + r.total + (r.band ? ': ' + esc(r.band[2]) : '') + '.</strong>';
+    return short ? ' · ' + r.total : ' <strong>Score ' + r.total + (r.n < s.items.length ? ' so far (' + r.n + ' of ' + s.items.length + ' items)' : r.band ? ': ' + esc(r.band[2]) : '') + '.</strong>';
   }
   SP.caseScales = function () {
     return (SP.tools.scales || []).map(function (s) { var r = scaleScore(s); return r.n ? { s: s, r: r } : null; }).filter(Boolean);
@@ -304,7 +304,7 @@
         return;
       }
       el.innerHTML = '<p class="as-score__n"><strong>' + r.total + '</strong> <span class="muted">(' + r.n + ' of ' + s.items.length + ' items answered)</span></p>' +
-        (r.band ? '<p><strong>' + esc(r.band[2]) + '.</strong> ' + esc(r.band[3]) + '</p>' : '') +
+        (r.n < s.items.length ? '<p>Answer every item to see what the score means.</p>' : r.band ? '<p><strong>' + esc(r.band[2]) + '.</strong> ' + esc(r.band[3]) + '</p>' : '') +
         (s.sub ? '<p>' + esc(s.sub.label) + ': <strong>' + r.sub + '</strong>. <span class="muted">' + esc(s.sub.note) + '</span></p>' : '');
     }
     bind(m, function () { C.scales[s.id].at = Date.now(); save(); draw(); });
