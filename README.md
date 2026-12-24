@@ -63,6 +63,7 @@ The app follows the 22 chapters of Section II (Diagnostic Criteria and Codes), o
 ## Across the app
 
 - **Menu**: a sidebar listing every chapter (current chapter expanded to its study modes; other chapters open in the study mode you are using), study tools, the reference library, the educator pages and an App group (Backup, What's new, About). It is docked and collapsible on wide screens, and slides in from the ☰ button or the Chapters tab on phones and tablets, with bottom tabs (Home, Chapters, Review, Exam, Library).
+- **How to Use** (menu > How to Use): short guides to each part of the app, with a guided tour on the real screens. The words and steps are in `data/howto.js`; `js/tour.js` is the shared engine and is the same file in every app.
 - **Back and forward buttons** (also Alt+Left / Alt+Right; going back returns you to where you were on the page) and **search** across chapters, cards, questions, disorders, helpers and glossary (press `/`).
 - **Daily review**, **board-style exam** (timed or untimed, scored by topic), **mistakes**, **bookmarks**.
 - **Today's 10 minutes**: due flashcards, three board questions and five time rules, with a study streak.
