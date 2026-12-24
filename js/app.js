@@ -1026,7 +1026,7 @@
         pt.sections.map(function (s) {
           n++;
           var bk = 'g:' + ch.id + '/' + s.id;
-          return '<section class="g-sec" id="' + s.id + '" aria-labelledby="' + s.id + '-h"><div class="g-sec__head"><h3 id="' + s.id + '-h"><span class="g-n">' + ch.number + '.' + n + '</span><span>' + esc(s.title) + '</span></h3>' +
+          return '<section class="g-sec" id="' + s.id + '" aria-labelledby="' + s.id + '-h"><div class="g-sec__head"><h3 id="' + s.id + '-h"><span class="g-n">' + ch.number + '.' + n + '</span><span>' + esc(s.title) + '</span></h3>' + (SP._app.presentBtn ? SP._app.presentBtn(ch, s) : '') +
             bookmarkBtn(bk, '#/c/' + ch.id + '/guide/' + s.id, s.title, 'Chapter ' + ch.number + ' study guide') + '</div>' +
             (s.pages ? '<p class="g-pages">DSM-5-TR p' + (String(s.pages).match(/[–-]/) ? 'p' : '') + '. ' + esc(s.pages) + '</p>' : '') +
             s.blocks.map(function (b, i) { return blockHTML(b, s.id + '--' + i); }).join('') + '</section>';
@@ -3445,6 +3445,7 @@
 
   /* ---------- internal API for js/study.js (study tools added in Stage 1) ---------- */
   SP._app = {
+    present: { sub: true },   // js/present.js: titles from sub-headings, and updates named when a length leaves them out
     store: store, esc: esc, fmt: fmt, plain: plain, plural: plural, pct: pct, shuffle: shuffle, slug: slug, today: today,
     chapter: chapter, allChapters: allChapters, planned: planned, DECKS: DECKS, MODES: MODES, LETTERS: LETTERS,
     cards: function () { return CARDS; }, cardList: function () { return CARD_LIST; }, srs: function () { return SRS; },
