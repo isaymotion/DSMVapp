@@ -689,7 +689,7 @@
     h = String(h || '').split('?')[0].replace(/\/[^\/]*--\d+$/, '');
     return h;
   }
-  function recentSkip(h) { return !h || h === '#' || h === '#/' || /^#\/(home|search)(\/|$)/.test(h); }
+  function recentSkip(h) { return !h || h === '#' || h === '#/' || /^#\/(home|search)(\/|$)|\/present(\/|$)/.test(h); }
   function recentEsc(s) { return String(s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
   function recordRecent() {
     var h = recentKey(location.hash);
