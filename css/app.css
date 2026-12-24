@@ -2313,3 +2313,8 @@ body.tabbar-hidden .toc-mobile:not(:focus-within):not(:has(details[open])) { tra
 
 /* Present mode: the styles are in css/present.css (shared by three apps). These are its two colours here. */
 :root { --pm-a: var(--m-mech); --pm-b: var(--m-clin); }
+
+/* ---------- Listen button (js/listen.js; the player bar brings its own styles) ---------- */
+.listen-btn { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; }
+.listen-btn svg { flex: none; }
+@media print { .listen-btn { display: none; } }

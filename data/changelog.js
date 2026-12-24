@@ -9,6 +9,16 @@
    and "Latest version <Month YYYY>" in the footer (index.html), data/app-meta.js and README.md. */
 window.APP_CHANGELOG = [
   {
+    version: '62.4.0',
+    date: '2026-12-24',
+    title: 'A better Listen button, with Isabella’s voice',
+    items: [
+      { type: 'feature', text: 'Listen, at the top of every study guide and high-yield page, has a new player. It goes section by section, and keeps reading while you look at other pages. You can pause, go back a little, choose a section and change the speed.', href: '#/c/ch08/guide', link: 'Try Chapter 8' },
+      { type: 'feature', text: 'Two voices: your device’s own voice, which works offline, or Isabella, a natural British voice that needs internet. Choose in the menu under Read-aloud voice. Isabella is ready for Chapter 8 only for now; other chapters use the device voice.' },
+      { type: 'update', text: 'ICD-10-CM codes, symbols and abbreviations are now read out properly, and page numbers are skipped. Tables and charts are not read out; the voice tells you to look at the screen.' }
+    ]
+  },
+  {
     version: '62.3.0',
     date: '2026-12-24',
     title: 'How to Use, with a guided tour',

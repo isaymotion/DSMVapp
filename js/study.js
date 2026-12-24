@@ -626,7 +626,7 @@
   SP.routes.notes = renderNotes;
 
   /* =====================================================================
-     Listen mode (the device's own speech voice; works offline)
+     Simple listen mode (the device's own speech voice). js/listen.js replaces it whenever the shared player is loaded.
      ===================================================================== */
   var TTS = 'speechSynthesis' in window && 'SpeechSynthesisUtterance' in window;
   function speakable(s) {
@@ -743,18 +743,19 @@
     var reading = root.querySelector('.reading'); if (!reading) return;
     var tools = document.createElement('div');
     tools.className = 'g-tools';
-    tools.innerHTML = '<a class="btn btn--solid" href="#/c/' + ch.id + '/present">Present</a>' + listenBtn('Listen from here') + '<a class="btn" href="#/c/' + ch.id + '/summary">One-page summary</a><a class="btn" href="#/notes">My notes</a>' +
+    tools.innerHTML = '<a class="btn btn--solid" href="#/c/' + ch.id + '/present">Present</a>' + (A.listenBtn ? A.listenBtn(ch, 'guide') : listenBtn('Listen from here')) + '<a class="btn" href="#/c/' + ch.id + '/summary">One-page summary</a><a class="btn" href="#/notes">My notes</a>' +
       '<p class="g-tools__tip">Select any sentence to highlight it; tap the pencil beside a section title to add a note.</p>';
     var intro = reading.querySelector('.reading__intro');
     reading.insertBefore(tools, intro || reading.firstChild);
     guideNotes(ch, root);
     guideHighlighting(ch, root);
-    var lb = tools.querySelector('[data-listen]');
+    var lb = tools.querySelector('[data-listen]:not(.listen-btn)');   // only without the shared player
     if (lb) lb.addEventListener('click', function () { var items = guideItems(root); startReader(items, 'Ch ' + ch.number + ' study guide', currentSecIndex(items)); });
   };
   SP.hooks.hy = function (ch, root) {
     var slot = root.querySelector('#hy-listen-slot');
-    if (slot && TTS) {
+    if (slot && A.listenBtn) slot.outerHTML = A.listenBtn(ch, 'high-yield');
+    else if (slot && TTS) {
       slot.outerHTML = listenBtn('Listen');
       var lb = root.querySelector('.hy-tools [data-listen]');
       lb.addEventListener('click', function () { var items = hyItems(root); startReader(items, 'Ch ' + ch.number + ' high yield', 0); });
