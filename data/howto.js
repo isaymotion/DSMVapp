@@ -28,7 +28,7 @@ window.HOWTO = {
         'Tap **Listen** at the top of any study guide or high-yield page. A small player opens at the bottom, and keeps going while you look at other pages.',
         'In the player you can pause, go back a little, or skip to the next section. Tap the section name to choose another section. Tables and charts are not read out; the voice tells you to look at the screen.',
         'To change the voice or speed, tap **Voice** in the player, or open the menu and tap **Read-aloud voice**. **Device voice** works offline. **Isabella** sounds more natural but needs internet, about 0.5 MB for each section.',
-        { note: 'Isabella is ready for Chapter 8 only for now. Everywhere else, the device voice reads instead.' }
+        { note: 'Isabella has recorded all 26 chapters. If you are offline, the device voice reads instead.' }
       ],
       tour: [
         { optional: true, at: '#/c/ch08/guide', target: '.listen-btn', title: 'Listen to the chapter', text: 'Reads this study guide aloud, section by section. High-yield pages have the same button.' }

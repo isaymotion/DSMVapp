@@ -9,6 +9,14 @@
    and "Latest version <Month YYYY>" in the footer (index.html), data/app-meta.js and README.md. */
 window.APP_CHANGELOG = [
   {
+    version: '62.5.0',
+    date: '2026-12-25',
+    title: 'Isabella now reads every chapter',
+    items: [
+      { type: 'feature', text: 'All 26 chapters are recorded in Isabella’s voice, both study guides and high-yield pages. To hear her, open the menu, tap Read-aloud voice and choose Isabella. She needs internet; the device voice still works offline.', href: '#/c/ch03/guide', link: 'Try Chapter 3' }
+    ]
+  },
+  {
     version: '62.4.0',
     date: '2026-12-24',
     title: 'A better Listen button, with Isabella’s voice',
