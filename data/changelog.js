@@ -9,6 +9,18 @@
    and "Latest version <Month YYYY>" in the footer (index.html), data/app-meta.js and README.md. */
 window.APP_CHANGELOG = [
   {
+    version: '62.0.2',
+    date: '2026-12-24',
+    title: 'Case builder suggestions no longer assume findings',
+    items: [
+      { type: 'correction', text: 'In the case presentation builder, “Draft the one-liner” and “Insert suggestions” could state things you had not entered, such as schizophrenia, male sex, a response to olanzapine or a normal workup. They now use only what you entered, and mark the rest “if present”, “if true” or “confirm”. Please read every suggestion before you use it.' },
+      { type: 'correction', text: 'The likely consultant questions, the slide-by-slide script and the example text in the forms were written around one case (for example “nine readmissions”). They are now general, and tell you what to state about your own patient.' },
+      { type: 'correction', text: 'The case tools no longer call every patient “he”.' },
+      { type: 'correction', text: 'Some mnemonics showed the words “DSM check” twice.' },
+      { type: 'correction', text: '“Recently opened” could list the app’s name instead of the page name when a page was slow to load.' }
+    ]
+  },
+  {
     version: '62.0.1',
     date: '2026-12-23',
     title: 'Clear top bar on iPhone',

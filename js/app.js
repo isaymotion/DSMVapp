@@ -697,6 +697,7 @@
     var head = null;   // first heading that is actually on screen (some apps keep hidden views in the page)
     Array.prototype.some.call(document.querySelectorAll('#main h1'), function (x) { if (x.getClientRects().length) { head = x; return true; } return false; });
     var title = head ? head.textContent.replace(/\s+/g, ' ').trim() : '';
+    if (!title && document.querySelector('#main .loading')) { queueRecent(); return; }   // chapters still loading: wait for the page's own title
     if (!title) title = document.title.replace(/\s+[\u2014\u2013|]\s+[^\u2014\u2013|]+$/, '');   // drop the ' — App name' ending
     title = title.replace(/^Chapter (\d+):\s*/, 'Ch $1 \u00b7 ').slice(0, 90);
     var list = store.get('recentPages', []);
