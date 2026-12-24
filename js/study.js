@@ -743,7 +743,7 @@
     var reading = root.querySelector('.reading'); if (!reading) return;
     var tools = document.createElement('div');
     tools.className = 'g-tools';
-    tools.innerHTML = listenBtn('Listen from here') + '<a class="btn" href="#/c/' + ch.id + '/summary">One-page summary</a><a class="btn" href="#/notes">My notes</a>' +
+    tools.innerHTML = '<a class="btn btn--solid" href="#/c/' + ch.id + '/present">Present</a>' + listenBtn('Listen from here') + '<a class="btn" href="#/c/' + ch.id + '/summary">One-page summary</a><a class="btn" href="#/notes">My notes</a>' +
       '<p class="g-tools__tip">Select any sentence to highlight it; tap the pencil beside a section title to add a note.</p>';
     var intro = reading.querySelector('.reading__intro');
     reading.insertBefore(tools, intro || reading.firstChild);

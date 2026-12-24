@@ -76,9 +76,10 @@ window.HOWTO = {
       ]
     },
     {
-      id: 'teach', title: 'Teach with it', summary: 'Teaching mode and printable summaries',
-      body: ['**Teaching mode**, in the menu under For educators, shows high-yield points, cards and questions full screen for a group. It does not change anyone’s review schedule or mistakes.', 'Every chapter’s high-yield page can be saved as a PDF. **All high-yield (PDF)** in the same part of the menu covers several chapters in one file.'],
-      tour: [{ at: '#/teach', target: 'main h1', title: 'Teaching mode', text: 'Choose the chapters and what to include, then present it on a big screen.' }]
+      id: 'teach', title: 'Teach with it', summary: 'Slides, teaching mode and summaries',
+      body: ['**Present**, near the top of every study guide, turns the chapter into slides. Choose the length and the parts to include on the first slide.', '**Teaching mode**, in the menu under For educators, shows high-yield points, cards and questions full screen for a group. It does not change anyone’s review schedule or mistakes.', 'Every chapter’s high-yield page can be saved as a PDF. **All high-yield (PDF)** in the same part of the menu covers several chapters in one file.'],
+      tour: [{ at: '#/c/ch01/guide', target: '.g-tools a[href$="/present"]', title: 'Present a chapter', text: 'Turns this chapter into slides. Choose Short, Standard or Full on the first slide.' },
+        { at: '#/teach', target: 'main h1', title: 'Teaching mode', text: 'Choose the chapters and what to include, then present it on a big screen.' }]
     }
   ]
 };

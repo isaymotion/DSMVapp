@@ -9,11 +9,32 @@
    and "Latest version <Month YYYY>" in the footer (index.html), data/app-meta.js and README.md. */
 window.APP_CHANGELOG = [
   {
-    version: '62.1.0',
+    version: '62.2.0',
     date: '2026-12-24',
     title: 'How to Use, with a guided tour',
     items: [
       { type: 'feature', text: 'New How to Use page in the menu: short guides to each part of the app. Tap Show me on a topic and the app points to the real buttons, one step at a time. New users are offered a short tour the first time they open the app.', href: '#/how-to-use' }
+    ]
+  },
+  {
+    version: '62.1.0',
+    date: '2026-12-24',
+    title: 'Present mode: any chapter as slides',
+    items: [
+      { type: 'feature', text: 'Open a chapter’s study guide and tap “Present”. The chapter becomes full-screen slides: criteria, time ladders, comparisons and cases, then facts to recall, exam traps and board questions.', href: '#/c/ch04/present', link: 'Try it with Chapter 4' },
+      { type: 'feature', text: 'Choose Short, Standard or Full on the first slide, and tick the parts of the chapter to include. Space shows the next answer or slide, the arrow keys move, S lists the slides, N shows the presenter’s notes, F fills the screen. On a phone, swipe.' }
+    ]
+  },
+  {
+    version: '62.0.2',
+    date: '2026-12-24',
+    title: 'Case builder suggestions no longer assume findings',
+    items: [
+      { type: 'correction', text: 'In the case presentation builder, “Draft the one-liner” and “Insert suggestions” could state things you had not entered, such as schizophrenia, male sex, a response to olanzapine or a normal workup. They now use only what you entered, and mark the rest “if present”, “if true” or “confirm”. Please read every suggestion before you use it.' },
+      { type: 'correction', text: 'The likely consultant questions, the slide-by-slide script and the example text in the forms were written around one case (for example “nine readmissions”). They are now general, and tell you what to state about your own patient.' },
+      { type: 'correction', text: 'The case tools no longer call every patient “he”.' },
+      { type: 'correction', text: 'Some mnemonics showed the words “DSM check” twice.' },
+      { type: 'correction', text: '“Recently opened” could list the app’s name instead of the page name when a page was slow to load.' }
     ]
   },
   {

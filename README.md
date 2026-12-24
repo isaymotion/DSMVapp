@@ -71,6 +71,7 @@ The app follows the 22 chapters of Section II (Diagnostic Criteria and Codes), o
 - **Time-rule drill**: 60-second sprint or 10 untimed questions, generated from the time ladders and disorder library.
 - **Notes and highlights** in the study guides (select text to highlight; pencil button for notes), listed at `#/notes`.
 - **Listen mode** for high yield and study guides (device speech voice, speed control).
+- **Present mode** per chapter (`#/c/chNN/present`, `js/present.js`): the study guide as full-screen slides in three lengths, with a choice of parts, presenter’s notes and answers to reveal. Built from the chapter data, so nothing is written twice.
 - **One-page summary** per chapter (`#/c/chNN/summary`), built from the disorder library and designed to print on one sheet.
 - **Reference library**: Disorder library, Diagnostic helpers, Compare disorders (with classic look-alike presets), Time criteria, ICD-10-CM codes, Glossary, and DSM-5-TR changes & updates.
 - **For educators**: teaching mode (full-screen high-yield blanks, cards, board questions, vignettes and **“Name that disorder”**, with countdown, two teams or show-of-hands voting, discussion prompts, flags and a review PDF), all high-yield as one PDF, and a *What's new* page.
