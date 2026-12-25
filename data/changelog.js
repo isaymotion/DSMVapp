@@ -9,6 +9,16 @@
    and "Latest version <Month YYYY>" in the footer (index.html), data/app-meta.js and README.md. */
 window.APP_CHANGELOG = [
   {
+    version: '62.5.2',
+    date: '2026-12-25',
+    title: 'Full screen and Listen fixes',
+    items: [
+      { type: 'correction', text: 'Full screen now stays on when you exit Present mode or Teach. Before, leaving a talk could also close the app’s own full screen view.' },
+      { type: 'correction', text: 'Listen with the device voice now reads lines with decimals and quotations clearly. Before, it could run some words together. The recorded Isabella voice was not affected.' },
+      { type: 'update', text: 'The app no longer waits for the read-aloud player when it opens, so a slow connection does not hold it up. Listen works as before.' }
+    ]
+  },
+  {
     version: '62.5.1',
     date: '2026-12-25',
     title: 'Safer wording and fewer wrong hints in the case tools',

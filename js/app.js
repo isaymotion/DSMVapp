@@ -2325,6 +2325,7 @@
     try { var r = (el.requestFullscreen || el.webkitRequestFullscreen).call(el); if (r && r.catch) r.catch(function () {}); } catch (e) { /* not supported */ }
   }
   function exitFullscreen() {
+    if (inFocus()) return;   // the app's own full screen view is on: it is left only by its own button or Esc
     try { if (isFullscreen()) { var r = (document.exitFullscreen || document.webkitExitFullscreen).call(document); if (r && r.catch) r.catch(function () {}); } } catch (e) {}
   }
 
@@ -2377,7 +2378,7 @@
         (it && S.timer && revealable(it) ? '<button class="tbtn teach__timer" type="button" id="t-timer" aria-label="Countdown, tap to pause"></button>' : '') +
         (it && it.kind !== 'hyt' ? '<button class="tbtn tbtn--icon' + (S.flags[it.id] ? ' is-flag' : '') + '" type="button" id="t-flag" aria-pressed="' + !!S.flags[it.id] + '" title="Flag to revisit (R)">' + (S.flags[it.id] ? '⚑ Flagged' : '⚐ Flag') + '</button>' : '') +
         '<button class="tbtn tbtn--icon" type="button" id="t-size" title="Text size (+)">Aa ' + TEACH_SIZES[size] + '</button>' +
-        '<button class="tbtn" type="button" id="t-fs">' + (isFullscreen() ? 'Exit full screen' : 'Full screen') + '</button><button class="tbtn" type="button" id="t-exit">Close</button></div>' +
+        (inFocus() ? '' : '<button class="tbtn" type="button" id="t-fs">' + (isFullscreen() ? 'Exit full screen' : 'Full screen') + '</button>') + '<button class="tbtn" type="button" id="t-exit">Close</button></div>' +
         '<div class="teach__progress"><span style="width:' + (Math.min(S.pos + 1, S.order.length) / S.order.length * 100) + '%"></span></div>';
     }
 
@@ -2457,7 +2458,7 @@
     }
     function wireBar() {
       box.querySelector('#t-exit').addEventListener('click', close);
-      box.querySelector('#t-fs').addEventListener('click', function () { if (isFullscreen()) exitFullscreen(); else enterFullscreen(); });
+      var fsBtn = box.querySelector('#t-fs'); if (fsBtn) fsBtn.addEventListener('click', function () { if (isFullscreen()) exitFullscreen(); else enterFullscreen(); });
       box.querySelector('#t-size').addEventListener('click', bump);
       var fl = box.querySelector('#t-flag'); if (fl) fl.addEventListener('click', flag);
     }
@@ -3446,6 +3447,7 @@
 
   /* ---------- internal API for js/study.js (study tools added in Stage 1) ---------- */
   SP._app = {
+    buildNav: buildNav,   // js/listen.js adds the voice entry to the menu
     present: { sub: true },   // js/present.js: titles from sub-headings, and updates named when a length leaves them out
     store: store, esc: esc, fmt: fmt, plain: plain, plural: plural, pct: pct, shuffle: shuffle, slug: slug, today: today,
     chapter: chapter, allChapters: allChapters, planned: planned, DECKS: DECKS, MODES: MODES, LETTERS: LETTERS,
@@ -3589,6 +3591,7 @@
     indexCards();
     updateNavBadges();
     route();
+    window.SP._app.ready = true;   // chapters are in and the first page is drawn
     setTopVar();
   }).catch(function (err) {
     main.innerHTML = '<div class="wrap empty" style="margin-top:48px"><h2>Chapter data did not load</h2><p>' + esc(err.message) + '. Check that every file listed in data/chapters.js exists in the repository.</p></div>';
